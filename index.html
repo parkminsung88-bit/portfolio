@@ -3,233 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="환경·에너지 연구, 온실가스 배출계수 개발, 사업 운영과 AI 프로젝트 포트폴리오">
-<title>Climate & Energy | Portfolio</title>
+<meta name="description" content="전과정평가(LCA), 온실가스 배출계수와 환경 데이터 검증, 디지털 업무 개선의 문제 해결 사례를 담은 포트폴리오.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Climate & Energy | 환경·에너지 연구 포트폴리오">
+<meta property="og:description" content="LCA 연구, 고로가스 배출계수 학술논문, 국가 배출계수 개발의 문제 해결 과정과 연구 성과.">
+<meta name="theme-color" content="#173b31">
+<title>Climate &amp; Energy | 환경·에너지 연구 포트폴리오</title>
 <style>
-:root{--paper:#f5f5ee;--white:#fff;--ink:#17241f;--muted:#64736b;--line:#dce1d8;--forest:#173b31;--deep:#0f2821;--lime:#cdeb83;--soft:#e8eee3;--radius:18px;--shadow:0 12px 36px rgba(31,50,40,.08);}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard","Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.68;font-size:15px;-webkit-font-smoothing:antialiased}
-button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #75a947;outline-offset:4px}button:disabled{cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.3;letter-spacing:-.045em}p{overflow-wrap:anywhere}ul{padding-left:19px;margin:9px 0 0}li+li{margin-top:5px}strong{font-weight:750}
-.shell{max-width:1180px;margin:auto;padding:0 36px}.nav{position:sticky;top:0;z-index:20;background:rgba(245,245,238,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav-inner{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;font-weight:800;letter-spacing:-.03em}.brand-mark{width:27px;height:27px;border-radius:50%;background:var(--forest);display:grid;place-items:center}.brand-mark:after{content:"";width:11px;height:11px;background:var(--lime);border-radius:50%;transform:translate(3px,-3px)}.links{display:flex;gap:25px;align-items:center;font-size:13px;font-weight:650;color:#52635a}.links a:hover{color:var(--forest)}.nav-cta,.btn{border:1px solid transparent;border-radius:8px;padding:10px 17px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;transition:transform .2s,background .2s;white-space:nowrap}.nav-cta{background:var(--forest);color:#fff;font-size:13px}.nav-cta:hover,.btn-dark:hover{background:#245044}.menu{display:none;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 11px}
-.hero{margin:35px 0 0;border-radius:25px;background:var(--deep);color:white;overflow:hidden;position:relative;display:grid;grid-template-columns:1.18fr .82fr;min-height:470px}.hero-left{padding:55px 47px 48px;position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center}.kicker{font-size:12px;letter-spacing:.13em;font-weight:750;color:#a9c6b8;text-transform:uppercase;display:flex;align-items:center;gap:9px;margin-bottom:21px}.kicker:before{content:"";height:7px;width:7px;background:var(--lime);border-radius:50%}.hero h1{font-size:clamp(35px,4.5vw,62px);line-height:1.21;word-break:keep-all;font-weight:800;letter-spacing:-.07em}.hero h1 em{font-style:normal;color:var(--lime)}.hero-description{font-size:16px;line-height:1.8;color:#d0dfd7;margin:23px 0 28px;max-width:560px;word-break:keep-all}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn-lime{background:var(--lime);color:#13251c;border-color:var(--lime)}.btn-lime:hover{background:#ddf6a7;transform:translateY(-2px)}.btn-ghost{border-color:#607b6e;background:transparent;color:#fff}.btn-ghost:hover{background:#234639}.btn-dark{background:var(--forest);color:white}.btn-light{background:white;color:var(--forest);border-color:var(--line)}.hero-right{position:relative;background:#21463a;display:flex;flex-direction:column;justify-content:center;padding:33px 35px;isolation:isolate}.hero-right:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background:repeating-linear-gradient(0deg,transparent 0 34px,#ffffff0b 35px 36px),repeating-linear-gradient(90deg,transparent 0 34px,#ffffff0b 35px 36px)}.hero-right:after{content:"";position:absolute;inset:auto -100px -180px auto;width:500px;height:500px;border-radius:50%;border:1px solid #b2d4a2aa;box-shadow:0 0 0 45px #a7d08b14,0 0 0 90px #a7d08b10,0 0 0 135px #a7d08b08;z-index:-1}.hero-panel{border:1px solid #90b39f75;background:#17392ed9;border-radius:20px;padding:23px;position:relative}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#b7ccbf;font-size:11px;letter-spacing:.09em;font-weight:700;margin-bottom:20px}.status-dot{width:7px;height:7px;background:var(--lime);border-radius:50%;display:inline-block;box-shadow:0 0 0 4px #d0ef831d}.core{font-size:25px;color:#edf3ef;line-height:1.4;font-weight:750;letter-spacing:-.035em;word-break:keep-all}.core span{color:var(--lime)}.hero-metrics{display:grid;grid-template-columns:repeat(2,1fr);margin-top:19px;border-top:1px solid #6e897c;}.metric{padding:17px 10px 6px 0}.metric:nth-child(2n){border-left:1px solid #ffffff25;padding-left:17px}.metric:nth-child(n+3){border-top:1px solid #ffffff25}.metric b{font-size:35px;line-height:1;font-weight:800;letter-spacing:-.06em;color:var(--lime);display:block}.metric small{color:#d3dfd9;font-size:12px;display:block;margin-top:7px}.hero-foot{font-size:12px;color:#c1d2c8;margin-top:18px;display:flex;align-items:center;gap:7px}.hero-foot::before{content:"";width:24px;height:1px;background:#a0c8a3}
-.identity{display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--line);padding:22px 0;gap:20px}.id-item{display:flex;gap:10px;align-items:flex-start}.id-item:not(:first-child){border-left:1px solid var(--line);padding-left:20px}.id-label{flex-shrink:0;color:var(--muted);font-size:12px;line-height:1.55;font-weight:650}.id-item strong{font-size:13px;word-break:keep-all;line-height:1.55}
-.section{padding:72px 0 0}.section-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:25px}.section-title .eyebrow{color:#397155;font-weight:700;letter-spacing:.1em;font-size:11px;text-transform:uppercase;margin-bottom:7px}.section-title h2{font-size:35px;font-weight:800}.section-note{color:var(--muted);font-size:13px;max-width:360px;word-break:keep-all}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}.filter{border:1px solid var(--line);padding:8px 15px;border-radius:8px;background:transparent;font-size:13px;color:#5a6d60;font-weight:650;transition:background .2s,color .2s}.filter[aria-pressed=true]{background:var(--forest);color:white;border-color:var(--forest)}.filter:hover:not([aria-pressed=true]){background:var(--soft)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.project{background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .2s,transform .2s;position:relative}.project:hover{box-shadow:var(--shadow);transform:translateY(-2px)}.project[hidden]{display:none}.project::before{content:"";height:4px;background:var(--acc,#76966d);position:absolute;top:0;left:0;width:100%;z-index:1}.project summary{padding:23px 25px 19px;cursor:pointer;list-style:none}.project summary::-webkit-details-marker{display:none}.project-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.category{font-size:10px;letter-spacing:.08em;color:#53675b;font-weight:800;text-transform:uppercase}.status{font-size:11px;color:#576d5e;padding:3px 9px;border-radius:5px;background:#edf2eb;white-space:nowrap}.project h3{font-size:23px;margin-bottom:10px;word-break:keep-all}.project .desc{font-size:14px;color:var(--muted);margin:0 0 15px;word-break:keep-all}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{border:1px solid #dce4d8;border-radius:5px;padding:3px 7px;color:#4f6554;font-size:11px;font-weight:600;line-height:1.5}.project-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #edf0ea;margin-top:18px;padding-top:13px;font-size:12px;font-weight:650;color:var(--forest)}.project-footer span:first-child{color:#6b7b70}.toggle{display:flex;gap:6px;align-items:center;white-space:nowrap}.toggle::after{content:"+";display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:var(--soft);font-size:17px}.project[open] .toggle::after{content:"−"}.project-body{background:#f7f9f5;padding:18px 25px 22px;border-top:1px solid var(--line);font-size:13px;color:#3d5146}.project-body h4{font-size:12px;color:#2d654b;margin:0 0 3px;text-transform:uppercase;letter-spacing:.02em}.project-body h4:not(:first-child){margin-top:18px}.project-body ul{margin-top:5px}.result{padding:12px 14px;background:#e8f0e4;border-radius:8px;margin-top:16px;color:#264f3a;border-left:3px solid #76a06c}.result b{display:block;font-size:11px;margin-bottom:4px;color:#38684d}.warning{color:#6d786f;font-size:12px;margin-top:9px}
-.career-shell{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px;align-items:start}.career-card,.skill-card,.record-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:26px}.career-card h3,.skill-card h3,.record-card h3{font-size:19px;margin-bottom:16px}.timeline{position:relative;margin-top:10px}.timeline:before{content:"";position:absolute;width:1px;top:10px;bottom:16px;background:var(--line);left:5px}.timeline-item{position:relative;padding:0 0 24px 24px}.timeline-item:last-child{padding-bottom:0}.timeline-item::before{content:"";position:absolute;left:0;top:7px;height:11px;width:11px;background:#8bb47d;border-radius:50%;box-shadow:0 0 0 4px white}.timeline-item.active::before{background:var(--forest)}.timeline-date{font-size:11px;color:#5d7767;font-weight:700;display:block;margin-bottom:5px}.timeline-item h4{font-size:16px;line-height:1.5;margin:0}.timeline-item p{color:var(--muted);font-size:12px;margin-top:4px}.skill-group+.skill-group{margin-top:19px;padding-top:17px;border-top:1px solid var(--line)}.skill-group h4{font-size:13px;margin:0 0 8px;color:#46624f}.skill-tags{display:flex;flex-wrap:wrap;gap:6px}.skill-tags span{font-size:12px;border:1px solid #dce4d9;padding:6px 9px;border-radius:6px;color:#3b5144;background:#f7f9f6}.skill-group p{font-size:12px;color:var(--muted);margin-top:7px}
-.records{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.record-card{padding:24px}.publication{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:17px}.publication h3{font-size:18px;line-height:1.55;margin:8px 0;word-break:keep-all}.record-meta{color:#68796d;font-size:12px}.record-kind{color:#2f6b4d;letter-spacing:.1em;font-weight:750;font-size:10px}.record-row{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #e9eee7;align-items:center;font-size:13px}.record-row:last-child{border-bottom:none}.record-row b{line-height:1.5}.record-row small{color:#6d7a71;font-size:11px;white-space:nowrap}.award{background:#e7f1db;border-radius:10px;padding:18px;margin-bottom:15px}.award h4{margin:5px 0 0;font-size:19px;color:#23523b;line-height:1.4}.award p{color:#536b50;font-size:12px;margin-top:7px}
-.contact-strip{margin:66px 0 32px;background:var(--forest);color:white;border-radius:22px;padding:30px 34px;display:flex;justify-content:space-between;align-items:center;gap:23px}.contact-strip h2{font-size:25px;margin-bottom:8px}.contact-strip p{color:#c0d4c8;font-size:13px}.evidence-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:11px 0 13px}.evidence-values>div{border:1px solid var(--line);border-radius:8px;padding:11px 8px;background:white}.evidence-values strong{display:block;font-size:22px;letter-spacing:-.055em;color:#23523b;line-height:1.25}.evidence-values small{font-size:11px;line-height:1.45;display:block;margin-top:5px;color:var(--muted);word-break:keep-all}.artifact-link{display:inline-flex;align-items:center;margin-top:9px;font-size:13px;font-weight:700;color:#23523b;text-decoration:underline;text-underline-offset:3px}.artifact-link:hover{color:#397155}#career{padding-bottom:45px}@media(max-width:620px){.evidence-values strong{font-size:19px}.evidence-values>div{padding:9px 6px}.evidence-values small{font-size:10px}}.footer{border-top:1px solid var(--line);padding:20px 0 30px;display:flex;justify-content:space-between;align-items:center;gap:12px;color:#78867a;font-size:11px}
-dialog{padding:0;border:1px solid #dce4d8;border-radius:19px;width:min(790px,calc(100% - 28px));max-height:91vh;color:var(--ink);background:var(--paper);box-shadow:0 20px 90px #071a1477}dialog::backdrop{background:#071b14aa;backdrop-filter:blur(3px)}.dialog-bar{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;z-index:5;padding:13px 22px}.dialog-bar b{font-size:14px}.dialog-actions{display:flex;gap:7px}.dialog-actions button{font-size:12px;padding:7px 12px}.resume{background:#fff;margin:18px;padding:29px 34px;border:1px solid var(--line);border-radius:7px}.resume h1{font-size:26px;line-height:1.3}.resume .sub{color:#53675c;font-size:12px;margin-top:6px}.resume section{margin-top:23px}.resume section h2{font-size:16px;color:var(--forest);border-bottom:1px solid #a1b7a5;padding-bottom:5px;margin-bottom:8px}.resume section h3{font-size:14px;margin:8px 0 2px}.resume p,.resume li{font-size:12px;line-height:1.65}.resume small{color:var(--muted)}.resume li+li{margin-top:2px}.resume ul{margin-top:3px}
-@media(max-width:850px){.shell{padding:0 22px}.links{gap:14px}.hero{grid-template-columns:1.07fr .93fr}.hero-left{padding:35px 28px}.hero-right{padding:25px 20px}.hero h1{font-size:43px}.hero-description{font-size:14px}.hero-panel{padding:18px}.core{font-size:21px}.id-item{flex-direction:column;gap:2px}.section{padding-top:56px}.project summary{padding:22px 20px 17px}.project-body{padding:17px 20px}.project h3{font-size:20px}.career-card,.skill-card,.record-card{padding:20px}}
-@media(max-width:620px){html{scroll-padding-top:73px}.shell{padding:0 16px}.nav-inner{min-height:61px;gap:10px}.brand{font-size:14px}.nav-cta{display:none}.menu{display:block}.links{display:none;position:absolute;left:0;right:0;top:61px;background:var(--paper);border-bottom:1px solid var(--line);padding:15px 20px;gap:15px;flex-direction:column;align-items:flex-start}.links.open{display:flex}.hero{margin-top:18px;display:block;min-height:auto;border-radius:19px}.hero-left{padding:31px 23px 28px}.hero h1{font-size:37px}.hero-description{margin:17px 0 23px}.hero-right{padding:19px 19px 21px}.hero-panel{padding:16px}.hero-metrics{margin-top:13px}.metric{padding:12px 7px 8px 0}.metric b{font-size:30px}.hero-foot{margin-top:12px}.identity{grid-template-columns:1fr;gap:10px;padding:17px 0}.id-item{flex-direction:row;gap:10px;align-items:center}.id-item:not(:first-child){padding-left:0;border-left:0}.id-label{min-width:68px}.section{padding-top:47px}.section-top{display:block;margin-bottom:17px}.section-title h2{font-size:28px}.section-note{margin-top:8px}.project-grid,.career-shell,.records{grid-template-columns:1fr}.project h3{font-size:21px}.project summary{padding:21px 20px 16px}.filter{font-size:12px;padding:7px 11px}.contact-strip{margin-top:47px;padding:24px 22px;align-items:flex-start;flex-direction:column}.contact-strip h2{font-size:22px}.footer{align-items:flex-start;flex-direction:column}.resume{margin:9px;padding:19px}.dialog-bar{padding:10px}.dialog-bar b{font-size:12px}.dialog-actions button{padding:6px 8px}.resume h1{font-size:23px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
-@media print{@page{margin:14mm}body{background:white;color:#000}body.print-resume>*,body.print-resume .nav{display:none!important}body.print-resume dialog{display:block!important;position:static!important;width:100%!important;max-height:none!important;border:0;box-shadow:none;overflow:visible;margin:0;padding:0}body.print-resume dialog::backdrop{display:none}body.print-resume .dialog-bar{display:none!important}body.print-resume .resume{display:block;margin:0;padding:0;border:0;border-radius:0}body.print-resume .resume section{break-inside:avoid}body.print-resume .resume h2{color:#000;border-color:#777}}
+:root{--bg:#f3f5ef;--paper:#fff;--ink:#1d2b23;--muted:#59685e;--line:#dbe2d7;--forest:#183b30;--deep:#102d24;--lime:#d8ed9c;--pale:#e8f1dd;--shadow:0 9px 27px #172d1e0a;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "Pretendard","Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.35;letter-spacing:-.045em;word-break:keep-all}a{color:inherit;text-decoration:none}button,summary{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #63973f;outline-offset:3px}button:disabled{cursor:default}ul,ol{padding-left:1.2em;margin:8px 0 0}li+li{margin-top:6px}strong{font-weight:750}p,li{overflow-wrap:break-word}p{word-break:keep-all}a,u{text-underline-offset:4px}.wrap{max-width:1220px;margin:auto;padding:0 40px}.site-nav{position:sticky;top:0;background:rgba(243,245,239,.97);z-index:30;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:67px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.045em;white-space:nowrap}.brand-mark{width:24px;height:24px;border-radius:50%;background:var(--forest);position:relative;flex:none}.brand-mark::after{content:"";position:absolute;border-radius:50%;width:10px;height:10px;background:var(--lime);top:4px;right:4px}.nav-links{display:flex;align-items:center;gap:23px;font-size:13px;color:var(--muted);font-weight:650}.nav-links a:hover{color:var(--forest);text-decoration:underline}.menu{display:none;border:1px solid var(--line);background:transparent;padding:5px 12px;border-radius:8px;color:var(--ink)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:8px;line-height:1.5;font-weight:720;white-space:nowrap;padding:10px 15px;font-size:13px}.btn:hover{background:#e8ecdf}.nav-paper{background:var(--forest);color:white;border-color:var(--forest)}.nav-paper:hover{background:#2a5341}.skip{position:absolute;left:-10000px}.skip:focus{position:fixed;top:8px;left:8px;background:white;padding:12px;z-index:80}
+.hero{margin-top:28px;border-radius:24px;background:var(--deep);display:grid;grid-template-columns:1.3fr .7fr;overflow:hidden;color:white;min-height:325px}.hero-copy{padding:35px 42px;display:flex;flex-direction:column;justify-content:center}.label{font-size:12px;font-weight:740;letter-spacing:.05em;color:#abc7b3;margin-bottom:12px}.hero h1{font-size:clamp(34px,4.1vw,53px);line-height:1.18;letter-spacing:-.065em}.hero h1 em{font-style:normal;color:var(--lime)}.lead{font-size:15px;line-height:1.8;color:#d3e0d6;max-width:610px;margin-top:16px}.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.hero-actions .btn:first-child{background:var(--lime);color:var(--deep);border-color:var(--lime)}.hero-actions .btn:first-child:hover{background:#e9f5bc}.hero-actions .btn:last-child{border-color:#779586;background:transparent;color:#fff}.hero-actions .btn:last-child:hover{background:#284b3c}.proof-panel{background:#214537;padding:29px 30px;display:flex;flex-direction:column;justify-content:center;gap:0}.proof-panel h2{font-size:14px;letter-spacing:0;color:#c7dacb;margin-bottom:11px}.proof-item{padding:13px 0;display:block;border-top:1px solid #ffffff26}.proof-item b{font-size:18px;line-height:1.4;color:#f1f6ef;letter-spacing:-.04em;display:block}.proof-item span{font-size:12px;color:#c0d2c6;display:block;margin-top:3px}.proof-item:hover b{text-decoration:underline;color:var(--lime)}.proof-item .proof-result{color:var(--lime)}.context{display:flex;flex-wrap:wrap;gap:9px 22px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}.context b{color:#374b3d;font-weight:700}
+section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:18px}.section-head h2{font-size:30px}.section-head>p{font-size:13px;max-width:440px;color:var(--muted)}.featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}.case{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:86px;display:flex;flex-direction:column}.case-main{padding:21px 21px 18px}.case-domain{font-size:11px;color:#55705d;font-weight:750;margin-bottom:7px;letter-spacing:.03em}.case h3{font-size:23px;min-height:62px}.case-role{font-size:12px;color:var(--muted);margin-top:6px;min-height:37px}.evidence{min-height:118px;background:#eaf0e3;border-bottom:1px solid var(--line);border-top:1px solid var(--line);padding:16px 21px;display:flex;justify-content:center;flex-direction:column;gap:3px}.evidence .cap{font-size:11px;color:#526b57;font-weight:750}.evidence .big{font-size:24px;line-height:1.25;letter-spacing:-.055em;font-weight:850;color:#1f4c35;word-break:keep-all}.evidence p{font-size:12px;color:#4e6153}.metric-pair{display:grid;grid-template-columns:1fr 1fr;gap:13px}.metric-pair div+div{border-left:1px solid #cbd8c8;padding-left:13px}.metric-pair b{font-size:25px;line-height:1.05;letter-spacing:-.045em;color:#214f39;display:block}.metric-pair span{display:block;font-size:11px;color:#4c6251;margin-top:4px;line-height:1.45}.paper-inline{font-weight:750;font-size:12px;color:#225039;text-decoration:underline;display:inline-block;margin-top:6px}.paper-inline:hover{color:#54833b}.brief{padding:17px 21px 12px;display:grid;gap:13px}.brief div{font-size:13px;color:#45564a;line-height:1.65}.brief b{display:block;font-size:11px;color:#22503d;margin-bottom:3px;letter-spacing:.025em}.case-details{border-top:1px solid var(--line);margin-top:3px}.case-details summary,.more-card summary{list-style:none}.case-details summary::-webkit-details-marker,.more-card summary::-webkit-details-marker{display:none}.case-details summary{padding:13px 21px;display:flex;align-items:center;justify-content:space-between;gap:10px;color:#234d38;font-weight:750;font-size:13px}.case-details summary:hover{background:#f6f9f3}.toggle-symbol{border-radius:50%;background:#e9f0e4;display:grid;place-items:center;width:25px;height:25px;flex:none;color:#28543d}.toggle-symbol::after{content:"+";font-size:18px;line-height:1}.case-details[open] .toggle-symbol::after,.more-card[open] .toggle-symbol::after{content:"−"}.case-body{font-size:13px;line-height:1.7;background:#f9fbf7;border-top:1px solid #e3e8df;padding:17px 21px 22px;color:#3f5145}.case-body h4,.more-body h4{font-size:12px;color:#326044;margin:0 0 4px}.case-body h4:not(:first-child),.more-body h4:not(:first-child){margin-top:16px}.case-body ol{margin-top:5px}.note{font-size:12px;color:#626e61;margin-top:9px}.callout{border-left:3px solid #719b67;padding:11px 13px;background:#e8f0e2;border-radius:0 8px 8px 0;margin-top:12px;color:#33503d}.callout b{display:block;font-size:11px;margin-bottom:3px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}.filter{font-size:13px;font-weight:650;background:transparent;border:1px solid var(--line);border-radius:7px;padding:7px 14px;color:#4e6252}.filter:hover{background:#e7eee2}.filter[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:#fff}.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;align-items:start}.more-card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden}.more-card[hidden]{display:none!important}.more-card summary{padding:19px 21px 16px}.more-card summary:hover{background:#f9fbf7}.more-heading{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}.more-card h3{font-size:20px}.more-card .case-domain{margin-bottom:5px}.more-card p{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.65}.more-result{font-size:13px;color:#2f5a41;font-weight:700;margin-top:11px;padding-top:10px;border-top:1px solid #e8ede4}.more-body{padding:16px 21px 21px;border-top:1px solid var(--line);background:#f9fbf7;font-size:13px;color:#405448}.more-body p{color:#405448;margin:0}.more-body h4{margin-bottom:3px}.more-body h4:not(:first-child){margin-top:13px}
+.records{display:grid;grid-template-columns:1.25fr .75fr;gap:14px;align-items:start}.record-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:22px}.record-card h3{font-size:18px;margin:7px 0 6px}.record-label{font-size:11px;color:#4c6e55;font-weight:750}.record-meta{font-size:12px;color:var(--muted)}.record-row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e7ece4;padding:10px 0;font-size:13px}.record-row:last-child{border-bottom:none}.record-row span{flex:none;color:var(--muted);font-size:12px}.publication{padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:15px}.award{background:var(--pale);padding:15px;border-radius:10px;margin-bottom:17px}.award h3{font-size:20px;color:#234d37}.award p{font-size:12px;color:#3f5c43}.capabilities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.capability{background:white;border:1px solid var(--line);border-radius:12px;padding:19px 21px}.capability h3{font-size:18px;color:#264d37;margin-bottom:9px}.capability p{font-size:13px;color:var(--muted)}.capability a{display:inline-block;font-size:12px;color:#26573b;font-weight:700;text-decoration:underline;margin-top:9px}.footer{border-top:1px solid var(--line);margin-top:42px;padding:20px 0 28px;color:#68786a;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px}.footer a:hover{text-decoration:underline}
+@media(max-width:920px){.wrap{padding:0 24px}.hero{grid-template-columns:1.15fr .85fr}.hero-copy{padding:31px}.proof-panel{padding:24px}.case-main,.brief,.case-body,.evidence{padding-left:16px;padding-right:16px}.case-details summary{padding-left:16px;padding-right:16px}.case h3{font-size:21px}.evidence{min-height:140px}.metric-pair{gap:7px}.metric-pair b{font-size:22px}.metric-pair div+div{padding-left:7px}.nav-links{gap:14px}}
+@media(max-width:740px){.wrap{padding:0 17px}.nav-inner{min-height:58px;gap:10px}.brand{font-size:14px}.nav-paper{display:none}.menu{display:block}.nav-links{display:none;position:absolute;left:0;right:0;top:58px;padding:16px 18px;flex-direction:column;align-items:flex-start;background:var(--bg);border-bottom:1px solid var(--line);gap:15px}.nav-links.open{display:flex}.hero{display:block;margin-top:17px;border-radius:18px;min-height:auto}.hero-copy{padding:29px 24px}.hero h1{font-size:36px}.lead{font-size:14px;line-height:1.75}.proof-panel{padding:18px 24px}.proof-item{padding:9px 0}.proof-panel h2{margin-bottom:5px}.proof-item b{font-size:16px}.context{gap:4px 14px;padding:13px 0;display:grid;grid-template-columns:1fr}.section-head{display:block;margin-bottom:15px}.section-head h2{font-size:26px}.section-head>p{margin-top:6px}.section{padding-top:38px!important}.featured,.more-grid,.records,.capabilities{grid-template-columns:1fr}.case h3,.case-role{min-height:0}.case h3{font-size:24px}.case-main,.brief,.case-body,.evidence{padding-left:21px;padding-right:21px}.evidence{min-height:auto;padding-top:14px;padding-bottom:14px}.case-details summary{padding-left:21px;padding-right:21px}.metric-pair{gap:15px}.metric-pair b{font-size:27px}.metric-pair div+div{padding-left:15px}.footer{flex-wrap:wrap;justify-content:space-between}.footer span:first-child{width:100%}html{scroll-padding-top:70px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:#fff;font-size:10pt}.wrap{max-width:100%;padding:0}.site-nav,.hero-actions,.filters,.case-details summary,.footer{display:none!important}.hero{color:#111;background:#fff;min-height:auto;border:1px solid #ddd;display:block;margin:0}.hero-copy{padding:15px}.hero h1{font-size:25pt}.hero h1 em,.lead,.label{color:#111}.proof-panel{display:none}.section{padding-top:20px!important}.featured,.more-grid,.records,.capabilities{display:block}.case,.more-card,.record-card,.capability{margin:0 0 12px;break-inside:avoid;box-shadow:none}.case h3,.case-role,.evidence{min-height:0}.case-main,.brief,.evidence,.case-body{padding:10px 14px}.case-details[open] .case-body{display:block}.case-details:not([open]){display:none}.more-card[hidden]{display:none}.record-card,.capability{padding:14px}}
 </style>
 </head>
 <body>
-<header class="nav">
-  <div class="shell nav-inner">
-    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>CLIMATE &amp; ENERGY</a>
-    <button class="menu" id="menuToggle" aria-expanded="false" aria-controls="mainNav">메뉴</button>
-    <nav class="links" id="mainNav" aria-label="주 메뉴">
-      <a href="#projects">프로젝트</a><a href="#research">연구 실적</a><a href="#career">경력과 기술</a>
-    </nav>
-    <a class="nav-cta" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">게재 논문 ↗</a>
-  </div>
+<a class="skip" href="#projects">대표 프로젝트로 건너뛰기</a>
+<header class="site-nav">
+<div class="wrap nav-inner">
+<a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>CLIMATE &amp; ENERGY</a>
+<button class="menu" id="menuToggle" aria-expanded="false" aria-controls="mainNav">메뉴</button>
+<nav class="nav-links" id="mainNav" aria-label="주 메뉴">
+<a href="#projects">대표 프로젝트</a><a href="#additional">추가 사례</a><a href="#research">연구 실적</a><a href="#capabilities">핵심 역량</a>
+</nav>
+<a class="btn nav-paper" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">게재 논문 ↗</a>
+</div>
 </header>
-<main class="shell" id="top">
-  <section class="hero" aria-label="프로필">
-    <div class="hero-left">
-      <div class="kicker">Climate · GHG · LCA</div>
-      <h1>환경·에너지 데이터를<br>연구하고, <em>실무로</em><br><em>연결합니다.</em></h1>
-      <p class="hero-description">전과정평가와 온실가스 배출계수 연구를 수행했으며, 연구사업 운영과 AI 기반 업무 개선을 함께 경험했습니다.</p>
-      <div class="actions"><a class="btn btn-lime" href="#projects">프로젝트 보기 ↓</a><a class="btn btn-ghost" href="#research">연구 실적 보기 ↗</a></div>
-    </div>
-    <div class="hero-right">
-      <div class="hero-panel">
-        <div class="panel-head"><span>RESEARCH &amp; EXPERIENCE</span><span class="status-dot" aria-hidden="true"></span></div>
-        <div class="core">연구에서<br><span>실제 운영</span>까지</div>
-        <div class="hero-metrics">
-          <div class="metric"><b>2</b><small>정부 연구과제 참여</small></div>
-          <div class="metric"><b>1</b><small>학술지 논문 게재</small></div>
-          <div class="metric"><b>3</b><small>학술대회 포스터 발표</small></div>
-          <div class="metric"><b>1</b><small>최우수 포스터상</small></div>
-        </div>
-      </div>
-      <div class="hero-foot">2026년 12월 기준</div>
-    </div>
-  </section>
-  <div class="identity">
-    <div class="id-item"><span class="id-label">학력</span><strong>세종대학교 기후에너지공학 석사 졸업 예정</strong></div>
-    <div class="id-item"><span class="id-label">현재 경력</span><strong>한국기후환경원 행정실장 · 2025.06~</strong></div>
-    <div class="id-item"><span class="id-label">핵심 기술</span><strong>SimaPro · ecoinvent · 온실가스 · AI</strong></div>
-  </div>
-  <section class="section" id="projects">
-    <div class="section-top">
-      <div class="section-title"><div class="eyebrow">Selected work</div><h2>주요 프로젝트</h2></div>
-      <p class="section-note">프로젝트별 연구 방법과 담당 역할, 확인된 결과와 산출물을 살펴볼 수 있습니다.</p>
-    </div>
-    <div class="filters" role="group" aria-label="프로젝트 분류">
-      <button class="filter" data-filter="all" aria-pressed="true">전체</button><button class="filter" data-filter="lca" aria-pressed="false">LCA</button><button class="filter" data-filter="ghg" aria-pressed="false">온실가스 연구</button><button class="filter" data-filter="ops" aria-pressed="false">사업 운영</button><button class="filter" data-filter="ai" aria-pressed="false">AI·자동화</button>
-    </div>
-    <div class="project-grid" id="projectGrid">
-      <details class="project" data-category="lca" style="--acc:#7b9c65">
-        <summary>
-          <div class="project-head"><span class="category">LCA · 석사학위논문</span><span class="status">심사 통과</span></div>
-          <h3>지열히트펌프 vs 가스보일러</h3>
-          <p class="desc">동일한 난방 서비스를 제공하는 두 시스템의 전과정 온실가스 배출량 비교 연구.</p>
-          <div class="tags"><span class="tag">SimaPro</span><span class="tag">ecoinvent 3.10</span><span class="tag">LCA 모델링</span></div>
-          <div class="project-footer"><span>석사과정 · 독립 연구 설계</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>담당 역할</h4><ul><li>연구 목적과 비교조건에 따른 시스템 경계, 기능단위 및 기준흐름 설정</li><li>전과정 목록자료 수집, LCA 모델링 및 온실가스 배출량 분석</li><li>외부 전문가 검토, 학위논문 작성 및 심사 대응</li></ul>
-          <div class="result"><b>확인된 성과</b>기존 연구실 과제와 별개로 연구체계를 직접 구성하고 학위논문 심사를 통과했습니다.</div>
-        </div>
-      </details>
-      <details class="project" data-category="ghg" style="--acc:#62918c">
-        <summary>
-          <div class="project-head"><span class="category">GHG · 한국에너지공단</span><span class="status">2026년 수행 중</span></div>
-          <h3>국가 온실가스 배출계수 개발</h3>
-          <p class="desc">석탄·기타에너지원과 발전부문 Non-CO₂ 배출계수 연구 및 국가기관 검증자료 준비.</p>
-          <div class="tags"><span class="tag">Non-CO₂</span><span class="tag">GIR 지침</span><span class="tag">GC 분석</span></div>
-          <div class="project-footer"><span>2025–2026 · 정부 연구과제</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>담당 역할</h4><ul><li>발열량 및 온실가스 배출계수 산정 실무, 연구자료 조사</li><li>발전소 담당자 협의, 시료 채취 및 정해진 조건에서 GC 분석</li><li>연구계획·예산·보고서 작성 공동 수행</li></ul>
-          <div class="result"><b>선제적 검증 대응</b>기존 최소표본수 중심의 보고서 초안을 GIR 산정지침 기반의 검토자료로 확대하여 내부 검토를 완료했습니다.</div>
-          <p class="warning">해당 검증 대응자료는 주관기관 제출 전 단계입니다.</p>
-          <h4>대외협의</h4><p>같은 발전사 내 기존 자료 제공자에게 동의를 얻고 협조 사례를 공유하여, 대부분의 대상 발전소에서 필요한 자료를 확보했습니다.</p>
-        </div>
-      </details>
-      <details class="project" data-category="ghg" style="--acc:#62918c">
-        <summary>
-          <div class="project-head"><span class="category">GHG · 학술논문</span><span class="status">2026년 게재</span></div>
-          <h3>고로가스 배출계수 및 불확도 평가</h3>
-          <p class="desc">축적된 사업장 데이터를 활용해 배출계수 관련 연구 공백을 발굴하고 학술논문으로 작성.</p>
-          <div class="tags"><span class="tag">탄소배출계수</span><span class="tag">CO₂</span><span class="tag">Monte Carlo</span></div>
-          <div class="project-footer"><span>한국기후변화학회지 · 1편</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>담당 역할</h4><ul><li>연구데이터 및 국내외 선행연구 검토, 논문 주제 선정</li><li>제공받은 실측자료를 활용한 배출계수 산정과 불확도 평가</li><li>국가 고유 배출계수와 결과 비교, 논문 작성 및 심사 대응</li></ul>
-          <div class="result"><b>확인된 성과</b>심사위원의 연구 필요성 및 차별성에 대한 지적을 검토해 본문을 수정하고 학술지 게재를 완료했습니다.</div>
-          <h4>학술지에 공개된 산정 결과</h4>
-          <div class="evidence-values"><div><strong>73.2</strong><small>탄소배출계수 (tC/TJ)</small></div><div><strong>267.1</strong><small>CO₂ 배출계수 (tCO₂/TJ)</small></div><div><strong>−0.4%</strong><small>국가 고유 탄소배출계수 대비</small></div></div>
-          <a class="artifact-link" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">학술지 공개 원문 보기 ↗</a>
-        </div>
-      </details>
-      <details class="project" data-category="ghg" style="--acc:#62918c">
-        <summary>
-          <div class="project-head"><span class="category">GHG · 국립농업과학원</span><span class="status">연구 참여</span></div>
-          <h3>영농부산물 소각 배출특성 연구</h3>
-          <p class="desc">영농부산물 소각의 미세먼지 배출특성 및 배출계수 개발 과제에 참여.</p>
-          <div class="tags"><span class="tag">MRU</span><span class="tag">TMS</span><span class="tag">Tedlar Bag</span></div>
-          <div class="project-footer"><span>정부 연구과제 · 실험 및 분석</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>담당 역할</h4><ul><li>영농부산물 발생 및 작물 재배지 현황 등 기초자료 확보</li><li>시료 준비 및 설정된 장비 운용, 배출가스 샘플링</li><li>기존 산정 양식을 활용한 배출계수 계산 및 연구예산 관리</li></ul>
-          <div class="result"><b>보유 경험</b>Cascade Impactor, MRU, TMS, Tedlar Bag 등 현장 측정 및 실험 절차 수행 경험을 쌓았습니다.</div>
-        </div>
-      </details>
-      <details class="project" data-category="ghg" style="--acc:#78a466">
-        <summary>
-          <div class="project-head"><span class="category">GHG · 학술대회 포스터</span><span class="status">최우수 포스터상</span></div>
-          <h3>전력 배출계수 연구</h3>
-          <p class="desc">전력 배출계수 관련 연구를 한국기후변화학회에서 포스터로 발표.</p>
-          <div class="tags"><span class="tag">전력 배출계수</span><span class="tag">학술 발표</span><span class="tag">수상</span></div>
-          <div class="project-footer"><span>한국기후변화학회</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>확인된 성과</h4>
-          <div class="result"><b>수상 실적</b>전력 배출계수 연구로 최우수 포스터상을 수상했습니다.</div>
-        </div>
-      </details>
-      <details class="project" data-category="ops,ai" style="--acc:#bfa16a">
-        <summary>
-          <div class="project-head"><span class="category">Operations · 교육 시스템</span><span class="status">구축·운영</span></div>
-          <h3>온실가스배출권관리사 교육 플랫폼</h3>
-          <p class="desc">교육 운영 요구사항을 정의하고 외부 개발자와 협업해 학습 관리 기능을 포함한 플랫폼 구축.</p>
-          <div class="tags"><span class="tag">교육 운영</span><span class="tag">진도율 관리</span><span class="tag">외주 협업</span></div>
-          <div class="project-footer"><span>요구사항 기획 · 서비스 운영</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>담당 역할</h4><ul><li>운영비, 유지관리 부담 및 학습 진도율 확인을 핵심 요구사항으로 설정</li><li>외부 개발자 협의 및 기능 수정 요청, 온라인·오프라인 교육 운영</li><li>교육생 모집, 입금 확인, 강사 일정 및 강의자료 관리</li></ul>
-          <div class="result"><b>확인된 성과</b>교육생별 진도율 확인 기능 구현. 교육생 피드백을 기반으로 기존에 없던 최종 요약 강의를 제안하고 도입했습니다.</div>
-        </div>
-      </details>
-      <details class="project" data-category="ops" style="--acc:#bfa16a">
-        <summary>
-          <div class="project-head"><span class="category">Operations · 행사 운영</span><span class="status">운영 경험</span></div>
-          <h3>기후에너지리더스포럼</h3>
-          <p class="desc">촉박한 행사 일정에 맞춰 참석자 관리, 제작물 준비, 현장 운영을 담당.</p>
-          <div class="tags"><span class="tag">프로그램북</span><span class="tag">현장 운영</span><span class="tag">업무분장</span></div>
-          <div class="project-footer"><span>행사자료 제작 · 현장 대응</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>담당 역할</h4><ul><li>초청, 참석 확인, 이름표·명패 및 현수막 제작</li><li>원고 취합, AI 이미지 도구를 활용한 프로그램북 제작</li><li>현장 인력 배치, 접수 및 행사 진행 지원</li></ul>
-          <div class="result"><b>대응 및 운영</b>참석자 변경에 대비해 예비 양식 약 10% 확보 및 현장 추가 제작. 초기 역할 혼선을 전체 브리핑으로 조정했습니다.</div>
-        </div>
-      </details>
-      <details class="project" data-category="ai" style="--acc:#7f8ca9">
-        <summary>
-          <div class="project-head"><span class="category">Digital · AI 자동화</span><span class="status">구현·사용</span></div>
-          <h3>AI를 활용한 업무 자동화</h3>
-          <p class="desc">업무 요구사항을 정의하고 AI 도구를 활용해 기능을 구현하며 반복 업무 개선을 시도.</p>
-          <div class="tags"><span class="tag">Claude Code</span><span class="tag">MCP</span><span class="tag">자동화</span></div>
-          <div class="project-footer"><span>업무 요구사항 · 기능 구현</span><span class="toggle">상세 보기</span></div>
-        </summary>
-        <div class="project-body">
-          <h4>프로젝트 경험</h4><ul><li>인스타그램 판매 자동화 시스템 구현 및 실제 사용</li><li>HWPX 문서의 PDF 변환 자동화 시도</li><li>AI 기반 이미지 제작, 영상 제작 외주 관리, 오르카 활용</li></ul>
-          <div class="result"><b>업무 적용</b>직접적인 소프트웨어 개발 전문성보다는 원하는 기능을 구체화하고 AI 도구를 활용해 작동하는 결과물을 구현하는 데 집중했습니다.</div>
-        </div>
-      </details>
-    </div>
-  </section>
-  <section class="section" id="research">
-    <div class="section-top"><div class="section-title"><div class="eyebrow">Academic records</div><h2>연구 실적과 수상</h2></div></div>
-    <div class="records">
-      <div class="record-card">
-        <div class="publication"><div class="record-kind">JOURNAL ARTICLE · 2026</div><h3>고로가스의 탄소배출계수와 이산화탄소 배출계수 개발 및 불확도 평가</h3><p class="record-meta">한국기후변화학회지 · Vol. 17, No. 4, pp. 745–751</p><a class="artifact-link" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">논문 원문 보기 ↗</a></div>
-        <div class="record-kind">CONFERENCE PRESENTATIONS</div>
-        <div class="record-row"><b>전력 배출계수 연구</b><small>포스터</small></div>
-        <div class="record-row"><b>고로가스 배출계수 연구</b><small>포스터</small></div>
-        <div class="record-row"><b>지열히트펌프 LCA 연구</b><small>포스터</small></div>
-        <div class="record-row"><b>에너지공단 과제 관련 기획세션</b><small>2회 운영</small></div>
-      </div>
-      <div class="record-card">
-        <div class="award"><span class="record-kind">AWARD</span><h4>최우수 포스터상</h4><p>한국기후변화학회 · 전력 배출계수 연구</p></div>
-        <h3>자격사항</h3>
-        <div class="record-row"><b>온실가스배출권관리사</b><small>보유</small></div>
-        <p class="section-note" style="margin-top:14px">연구·실험·분석과 연구사업 운영 경험을 환경·탄소관리 관련 업무에 연결할 수 있습니다.</p>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="career">
-    <div class="section-top"><div class="section-title"><div class="eyebrow">Experience &amp; capabilities</div><h2>경력과 기술</h2></div><p class="section-note">환경 분야 연구 전문성과 실무 운영 경험을 함께 축적해 왔습니다.</p></div>
-    <div class="career-shell">
-      <div class="career-card">
-        <h3>경력 타임라인</h3>
-        <div class="timeline">
-          <div class="timeline-item active"><span class="timeline-date">2025.06–현재</span><h4>한국기후환경원 행정실장</h4><p>연구사업 관리 · 비영리법인 운영 · 교육 및 행사</p></div>
-          <div class="timeline-item active"><span class="timeline-date">2025–현재</span><h4>세종대학교 기후에너지공학 석사과정</h4><p>정부 연구과제 · LCA 연구 · 학위논문 심사 통과</p></div>
-          <div class="timeline-item"><span class="timeline-date">2019–</span><h4>세종대학교 환경에너지공간융합학과</h4><p>환경·에너지 분야 학사과정</p></div>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3>기술 및 도구</h3>
-        <div class="skill-group"><h4>환경·연구 분석</h4><div class="skill-tags"><span>SimaPro</span><span>ecoinvent 3.10</span><span>LCA</span><span>배출계수 산정</span><span>불확도 평가</span><span>Excel</span></div></div>
-        <div class="skill-group"><h4>측정·실험 경험</h4><div class="skill-tags"><span>GC</span><span>MRU</span><span>TMS</span><span>Cascade Impactor</span><span>Tedlar Bag</span></div></div>
-        <div class="skill-group"><h4>연구사업·행정 시스템</h4><div class="skill-tags"><span>IRIS</span><span>나라장터</span><span>e나라도움</span><span>홈택스</span><span>Google Forms</span><span>Zoom</span></div></div>
-        <div class="skill-group"><h4>AI·디지털 서비스</h4><div class="skill-tags"><span>Claude Code</span><span>MCP</span><span>생성형 AI</span><span>업무 자동화</span><span>서비스 요구사항 기획</span></div></div>
-      </div>
-    </div>
-  </section>
-  <footer class="footer"><span>CLIMATE &amp; ENERGY · Career Portfolio</span><span>업데이트 2026.12.27</span><a href="#top">맨 위로 ↑</a></footer>
+<main class="wrap" id="top">
+<section class="hero" aria-labelledby="intro-title">
+<div class="hero-copy">
+<p class="label">환경·에너지 연구 포트폴리오</p>
+<h1 id="intro-title">환경 데이터를 분석하고,<br><em>그 근거를 검증합니다.</em></h1>
+<p class="lead">전과정평가(LCA) 모델 설계부터 온실가스 배출계수 산정·불확도 평가까지. 연구 데이터의 신뢰성을 높이는 과정과 현장 업무를 디지털 도구로 개선한 경험을 담았습니다.</p>
+<div class="hero-actions"><a class="btn" href="#projects">대표 사례 보기 ↓</a><a class="btn" href="#case-ai" data-reveal="case-ai">AI 업무 개선 사례 ↗</a></div>
+</div>
+<aside class="proof-panel" aria-label="주요 확인 성과">
+<h2>주요 성과</h2>
+<a class="proof-item" href="#case-lca"><b>석사학위논문 <span class="proof-result" style="display:inline;font-size:inherit;color:var(--lime)">심사 통과</span></b><span>SimaPro 기반 지열히트펌프·가스보일러 LCA</span></a>
+<a class="proof-item" href="#case-bfg"><b>한국기후변화학회지 <span class="proof-result" style="display:inline;font-size:inherit;color:var(--lime)">논문 게재</span></b><span>고로가스 탄소·CO₂ 배출계수 및 불확도 평가</span></a>
+<a class="proof-item" href="#case-electricity" data-reveal="case-electricity"><b>전력 배출계수 <span class="proof-result" style="display:inline;font-size:inherit;color:var(--lime)">최우수 포스터상</span></b><span>한국기후변화학회 학술대회</span></a>
+</aside>
+</section>
+<div class="context"><span><b>세종대학교</b> 기후에너지공학 석사 졸업 예정</span><span><b>한국기후환경원</b> 행정실장 · 2025.06~현재</span><span><b>자격</b> 온실가스배출권관리사</span></div>
+<section class="section" id="projects" aria-labelledby="projects-title">
+<div class="section-head"><h2 id="projects-title">대표 프로젝트</h2><p>환경성 평가, 배출계수 산정, 데이터 검증의 세 가지 사례</p></div>
+<div class="featured">
+<article class="case" id="case-lca">
+<div class="case-main"><p class="case-domain">전과정평가 · 석사학위논문</p><h3>지열히트펌프와 가스보일러 LCA 비교</h3><p class="case-role">연구 설계·모델링·논문 작성 | 석사 연구</p></div>
+<div class="evidence"><span class="cap">연구 성과</span><span class="big">학위논문 심사 통과</span><p>평가체계 직접 설계 · 외부 전문가 검토</p></div>
+<div class="brief"><div><b>문제</b>에너지 사용 방식이 다른 난방설비를 어떻게 동일한 서비스 기준으로 비교할 것인가?</div><div><b>내가 선택한 접근</b>기능단위·시스템 경계·기준흐름을 설정하고 SimaPro와 ecoinvent 3.10으로 모델링.</div><div><b>나의 기여</b>연구 설계, 데이터 수집, 결과 분석 및 논문 작성 전 과정 수행.</div></div>
+<details class="case-details"><summary>연구 설계와 검토 과정<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
+<h4>문제의 원인</h4><p>서로 다른 난방 시스템을 단순 연료 사용량으로 비교하면 같은 서비스에 대한 환경성 평가가 어렵습니다. 비교 목적에 맞는 기능단위와 평가 범위를 먼저 설정해야 했습니다.</p>
+<h4>해결 과정</h4><ol><li>지도교수와 지열히트펌프 및 전과정평가를 결합한 독립 연구 주제를 선정했습니다.</li><li>비교조건, 시스템 경계, 기능단위 및 기준흐름을 설계하고 필요한 목록자료를 수집했습니다.</li><li>SimaPro와 ecoinvent 3.10을 활용해 두 난방설비의 배출량을 비교했습니다.</li><li>외부 전문가에게 방법론을 2차 검토받고 학위논문을 작성했습니다.</li></ol>
+<div class="callout"><b>확인된 결과</b>석사학위논문 심사를 통과했습니다.</div>
+</div></details>
+</article>
+<article class="case" id="case-bfg">
+<div class="case-main"><p class="case-domain">배출계수·불확도 · 학술지 논문</p><h3>고로가스 배출계수 및 불확도 평가</h3><p class="case-role">주제 발굴·산정·논문 심사 대응 | 2026년 게재</p></div>
+<div class="evidence"><span class="cap">논문에 공개된 산정값</span><div class="metric-pair"><div><b>73.2</b><span>탄소배출계수<br>tC/TJ</span></div><div><b>267.1</b><span>CO₂ 배출계수<br>tCO₂/TJ</span></div></div><a class="paper-inline" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">공개 논문 원문 ↗</a></div>
+<div class="brief"><div><b>문제</b>기존 축적 데이터에서 연구 공백을 찾아 이미 고시된 배출계수의 연구 필요성을 설명해야 했습니다.</div><div><b>내가 선택한 접근</b>시료 분석자료로 기존 국가 고유 배출계수를 검토하고 몬테카를로 기반 불확도 평가.</div><div><b>나의 기여</b>주제 선정, 제공받은 자료 분석, 논문 작성 및 심사 의견 반영.</div></div>
+<details class="case-details"><summary>분석 방법과 심사 대응<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
+<h4>문제의 원인</h4><p>장기간 축적된 연구데이터 중 많은 부분은 이미 고시와 논문에 활용되었습니다. 고로가스 관련 학술연구 공백을 검토하고, 시료 분석을 통한 기존 배출계수의 검증 가치를 정리했습니다.</p>
+<h4>해결 과정</h4><ol><li>보유 데이터 및 선행연구를 검토해 주제를 발굴했습니다.</li><li>제공받은 실측자료에 기존 산정방법을 적용해 탄소·CO₂ 배출계수를 계산했습니다.</li><li>몬테카를로 시뮬레이션 기반 불확도 평가 및 국가 고유 배출계수와의 비교를 진행했습니다.</li><li>심사 의견에 답변하고 논문의 연구 필요성과 차별성을 보완했습니다.</li></ol>
+<div class="callout"><b>검증 가능한 결과</b>탄소배출계수 73.2 tC/TJ, CO₂ 배출계수 267.1 tCO₂/TJ. 국가 고유 탄소배출계수 대비 약 0.4% 낮은 산정 결과. 한국기후변화학회지 2026년 17권 4호 745–751쪽 게재.</div><p class="note">0.4%는 연구에서 비교한 값이며 배출 감축률이나 성과 개선율을 뜻하지 않습니다.</p><a class="paper-inline" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">게재 논문 확인 ↗</a>
+</div></details>
+</article>
+<article class="case" id="case-national">
+<div class="case-main"><p class="case-domain">자료 확보·검증 · 한국에너지공단</p><h3>국가 온실가스 배출계수 개발</h3><p class="case-role">연구 실무·GC 분석·검증자료 초안 | 2025–2026</p></div>
+<div class="evidence"><span class="cap">연구 수행 결과</span><span class="big">GIR 지침 기반 검토자료</span><p>대부분의 발전소 자료 확보 · 내부 검토</p></div>
+<div class="brief"><div><b>문제</b>발전소 자료 확보에 제약이 있고, 배출계수 신뢰성을 최소표본수 외의 근거로 설명할 필요가 있었습니다.</div><div><b>내가 선택한 접근</b>동의를 얻은 협조 사례를 활용해 자료를 확보하고 공식 GIR 산정지침에 맞춰 검토 범위를 확대.</div><div><b>나의 기여</b>자료 협의·실험·데이터 처리 및 검증자료 초안 작성. 계획·예산·보고서는 공동 수행.</div></div>
+<details class="case-details"><summary>협의·실험·검증 대응 과정<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
+<h4>문제의 원인</h4><p>신규 발전소 담당자는 기존 협조 실적을 알지 못하거나 자료 제공을 부담스러워했습니다. 검증자료는 최소표본수 검토에 집중되어 있었습니다.</p>
+<h4>해결 과정</h4><ol><li>협조한 발전소에 자료 공유 동의를 받아 같은 발전사 내 담당자에게 협조 사례를 설명했습니다.</li><li>외부 실험실 일정에 맞춰 약 5일 동안 하루 12시간씩 GC 분석을 수행하고 기존 산정 양식에 측정결과를 입력했습니다.</li><li>GIR 산정지침을 조사해 최소표본수 중심 초안에서 공식 지침 기반 검증 근거로 범위를 넓혔습니다.</li><li>박사 연구원과 계획·예산·보고서를 공동 진행하고 내부 검토를 받았습니다.</li></ol>
+<div class="callout"><b>확인된 결과</b>대부분의 발전소 자료를 확보했고, 공식 산정지침을 반영한 검증 대응자료를 마련해 내부 검토를 받았습니다.</div>
+<p class="note">기존 연구체계 내에서 수행한 역할이며, 해당 검증자료는 주관기관 제출 전 단계입니다. 일부 자료는 기업 기밀·담당자 연락 문제로 확보하지 못했습니다.</p>
+</div></details>
+</article>
+</div>
+</section>
+<section class="section" id="additional" aria-labelledby="additional-title">
+<div class="section-head"><h2 id="additional-title">추가 프로젝트</h2><p>AI 기반 업무 개선, 시스템 도입, 교육·행사 운영과 추가 연구 경험</p></div>
+<div class="filters" role="group" aria-label="추가 프로젝트 분류"><button type="button" class="filter" data-filter="all" aria-pressed="true">전체</button><button type="button" class="filter" data-filter="ai" aria-pressed="false">AI·자동화</button><button type="button" class="filter" data-filter="ops" aria-pressed="false">사업 운영</button><button type="button" class="filter" data-filter="research" aria-pressed="false">추가 연구</button></div>
+<div class="more-grid" id="projectGrid">
+<details class="more-card" id="case-ai" data-category="ai">
+<summary><div class="more-heading"><div><div class="case-domain">AI · 업무 기능 구현</div><h3>인스타그램 판매 자동화</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>빈티지 의류 판매 경험을 바탕으로 필요한 업무 기능을 정의하고 AI를 활용해 구현.</p><div class="more-result">결과: 실제 판매 업무에 적용</div></summary>
+<div class="more-body"><h4>문제</h4><p>반복적인 판매 업무를 지원하는 기능이 필요했습니다.</p><h4>해결과 개인 기여</h4><p>필요한 기능을 구체화하고 AI를 이용해 구현하는 방식으로 접근했습니다. Claude Code와 MCP 활용 경험을 바탕으로 업무 자동화를 실사용했습니다.</p><h4>결과</h4><p>판매 자동화를 구현해 실제 업무에 활용했습니다. 별도로 HWPX→PDF 문서 변환 자동화도 시도했습니다.</p></div>
+</details>
+<details class="more-card" id="case-platform" data-category="ops">
+<summary><div class="more-heading"><div><div class="case-domain">시스템 도입 · 교육 운영</div><h3>온실가스배출권관리사 교육 플랫폼</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>장기 유지관리와 교육 이력 증빙을 고려해 외부 개발자와 요구사항을 정의.</p><div class="more-result">결과: 교육생별 진도율 확인 기능 구현·운영</div></summary>
+<div class="more-body"><h4>문제</h4><p>교육 운영비와 유지관리 부담을 줄이면서 수강 이력을 확인할 수 있어야 했습니다.</p><h4>선택 이유와 개인 기여</h4><p>직접 제작보다 외부 개발자와의 협업을 택하고 교육생별 진도율을 핵심 요구사항으로 지정했습니다. 단기 교육의 신청·입금 확인은 자동화 구축 시간과 비교해 수작업을 유지했습니다.</p><h4>결과</h4><p>진도율을 확인할 수 있는 플랫폼을 구축·운영했습니다. 현장 교육생 의견을 바탕으로 총책임자에게 최종 요약 강의를 제안해 도입했습니다.</p></div>
+</details>
+<details class="more-card" id="case-forum" data-category="ops,ai">
+<summary><div class="more-heading"><div><div class="case-domain">생성형 AI · 행사 제작 및 운영</div><h3>기후에너지리더스포럼</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>촉박한 일정과 원고 수집 지연을 고려해 편집 준비를 선행하고 생성형 AI로 디자인 요소 제작.</p><div class="more-result">결과: 프로그램북 실제 행사 사용 · 현장 변경 대응</div></summary>
+<div class="more-body"><h4>문제</h4><p>원고와 참석자가 늦게 확정되어 프로그램북과 명찰 제작 시간이 부족했습니다.</p><h4>해결과 개인 기여</h4><p>제작 가능한 편집 요소를 먼저 준비하고 AI로 표지·배경을 제작했습니다. 마감 시간을 두고 명찰 예비 양식 약 10%를 확보해 추가 참석자에 대응했습니다.</p><h4>결과</h4><p>프로그램북을 행사에 사용했고, 현장 업무분장 혼선은 전체 브리핑으로 조정했습니다.</p></div>
+</details>
+<details class="more-card" id="case-electricity" data-category="research">
+<summary><div class="more-heading"><div><div class="case-domain">학술대회 · 전력 배출계수</div><h3>전력 배출계수 연구</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>전력 배출계수 관련 연구를 한국기후변화학회에서 포스터로 발표했습니다.</p><div class="more-result">결과: 최우수 포스터상 수상</div></summary><div class="more-body"><h4>학술 성과</h4><p>한국기후변화학회 전력 배출계수 연구 포스터 발표 및 최우수 포스터상 수상.</p></div>
+</details>
+<details class="more-card" id="case-agriculture" data-category="research">
+<summary><div class="more-heading"><div><div class="case-domain">실험·자료 조사 · 국립농업과학원</div><h3>영농부산물 소각 배출특성 연구</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>미세먼지 배출특성 구명 및 배출계수 개발 과제의 실험과 기초자료 조사에 참여.</p><div class="more-result">수행: 시료 준비·장비 운용·배출계수 산정 지원</div></summary>
+<div class="more-body"><h4>개인 기여</h4><p>기존 연구과제에 합류하여 영농부산물 발생과 작물지 현황을 조사하고 시료를 준비했습니다. 설정된 장비를 운용하고 기존 산정양식에 따라 배출계수 계산 및 연구예산 관리를 수행했습니다.</p><h4>사용 도구</h4><p>Cascade Impactor, MRU, TMS, Tedlar Bag 등 기존 실험장비.</p></div>
+</details>
+</div>
+</section>
+<section class="section" id="research" aria-labelledby="research-title">
+<div class="section-head"><h2 id="research-title">연구 실적 및 수상</h2></div>
+<div class="records">
+<div class="record-card"><div class="publication"><span class="record-label">학술지 논문 · 2026</span><h3>고로가스의 탄소배출계수와 이산화탄소 배출계수 개발 및 불확도 평가</h3><p class="record-meta">한국기후변화학회지 · Vol. 17, No. 4, pp. 745–751</p><a class="paper-inline" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">공식 학술지 원문 ↗</a></div>
+<span class="record-label">학술대회 발표·운영</span><div class="record-row"><strong>전력 배출계수 연구</strong><span>포스터</span></div><div class="record-row"><strong>고로가스 배출계수 연구</strong><span>포스터</span></div><div class="record-row"><strong>지열히트펌프 전과정평가 연구</strong><span>포스터</span></div><div class="record-row"><strong>한국에너지공단 과제 기획세션</strong><span>2회 운영</span></div></div>
+<div class="record-card"><div class="award"><span class="record-label">한국기후변화학회</span><h3>최우수 포스터상</h3><p>전력 배출계수 연구</p></div><h3>학위 및 자격</h3><div class="record-row"><strong>석사학위논문</strong><span>심사 통과</span></div><div class="record-row"><strong>온실가스배출권관리사</strong><span>보유</span></div></div>
+</div>
+</section>
+<section class="section" id="capabilities" aria-labelledby="capabilities-title">
+<div class="section-head"><h2 id="capabilities-title">핵심 역량과 적용 사례</h2></div>
+<div class="capabilities">
+<article class="capability"><h3>환경성 평가 설계</h3><p>기능단위·시스템 경계·기준흐름 설정 및 SimaPro·ecoinvent 3.10 기반 LCA 모델링.</p><a href="#case-lca">지열히트펌프 LCA 사례로 이동</a></article>
+<article class="capability"><h3>배출계수 산정·검증</h3><p>실측자료 기반 배출계수 산정, 몬테카를로 불확도 평가, GIR 산정지침 검토 및 GC 분석.</p><a href="#case-bfg">학술지 논문 사례로 이동</a> · <a href="#case-national">국가 배출계수 사례로 이동</a></article>
+<article class="capability"><h3>연구사업·디지털 서비스 운영</h3><p>기관 협의, 연구사업 예산·정산, 시스템 요구사항 정의와 외부 개발 협업.</p><a href="#case-platform" data-reveal="case-platform">교육 플랫폼 사례로 이동</a></article>
+<article class="capability"><h3>AI 기반 업무 개선</h3><p>Claude Code·MCP 등 AI 도구를 활용해 업무에 필요한 기능을 구현하고 생성형 AI로 제작물을 준비.</p><a href="#case-ai" data-reveal="case-ai">판매 자동화 사례로 이동</a></article>
+</div>
+</section>
+<footer class="footer"><span>CLIMATE &amp; ENERGY · Portfolio</span><span>업데이트 2026.12.27</span><a href="#top">맨 위로 ↑</a></footer>
 </main>
-
 <script>
 (function(){
-  const menu=document.getElementById('menuToggle'), nav=document.getElementById('mainNav');
+  const menu=document.getElementById('menuToggle');
+  const nav=document.getElementById('mainNav');
+  const mobile=()=>window.matchMedia('(max-width:740px)').matches;
+  function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}
   menu.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(opened));});
-  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
-  const filterButtons=[...document.querySelectorAll('.filter')], cards=[...document.querySelectorAll('.project')];
-  filterButtons.forEach(button=>button.addEventListener('click',()=>{const selected=button.dataset.filter;filterButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));cards.forEach(card=>{card.hidden=selected!=='all'&&!card.dataset.category.split(',').includes(selected);});}));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&mobile()&&nav.classList.contains('open')){closeMenu();menu.focus();}});
+  const buttons=[...document.querySelectorAll('.filter')];
+  const cards=[...document.querySelectorAll('.more-card')];
+  function setFilter(selected){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===selected)));cards.forEach(card=>{card.hidden=selected!=='all'&&!card.dataset.category.split(',').includes(selected);});}
+  buttons.forEach(button=>button.addEventListener('click',()=>setFilter(button.dataset.filter)));
+  function reveal(id){const card=document.getElementById(id);if(card&&card.classList.contains('more-card')){if(card.hidden)setFilter('all');card.open=true;}}
+  document.querySelectorAll('[data-reveal]').forEach(link=>link.addEventListener('click',()=>reveal(link.dataset.reveal)));
+  function onHash(){const id=location.hash.slice(1);if(id)reveal(id);}
+  window.addEventListener('hashchange',onHash);
+  onHash();
 })();
 </script>
 </body>
