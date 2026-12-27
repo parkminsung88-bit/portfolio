@@ -114,7 +114,7 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 </div>
 <aside class="proof-panel" aria-label="주요 확인 성과">
 <h2>주요 성과</h2>
-<a class="proof-item" href="#case-lca"><b>석사학위논문 <span class="proof-result" style="display:inline;font-size:inherit;color:var(--lime)">심사 통과</span></b><span>SimaPro 기반 지열히트펌프·가스보일러 LCA</span></a>
+<a class="proof-item" href="#case-lca"><b>석사학위논문 <span class="proof-result" style="display:inline;font-size:inherit;color:var(--lime)">심사 통과</span></b><span>Brightway2 기반 지열히트펌프·가스보일러 LCA</span></a>
 <a class="proof-item" href="#case-bfg"><b>한국기후변화학회지 <span class="proof-result" style="display:inline;font-size:inherit;color:var(--lime)">논문 게재</span></b><span>고로가스 탄소·CO₂ 배출계수 및 불확도 평가</span></a>
 <a class="proof-item" href="#case-electricity" data-reveal="case-electricity"><b>전력 배출계수 <span class="proof-result" style="display:inline;font-size:inherit;color:var(--lime)">최우수 포스터상</span></b><span>한국기후변화학회 학술대회</span></a>
 </aside>
@@ -126,12 +126,12 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 <article class="case" id="case-lca">
 <div class="case-main"><p class="case-domain">전과정평가 · 석사학위논문</p><h3>지열히트펌프와 가스보일러 LCA 비교</h3><p class="case-role">연구 설계·모델링·논문 작성 | 석사 연구</p></div>
 <div class="evidence"><span class="cap">연구 성과</span><span class="big">학위논문 심사 통과</span><p>평가체계 직접 설계 · 외부 전문가 검토</p></div>
-<div class="brief"><div><b>문제</b>에너지 사용 방식이 다른 난방설비를 어떻게 동일한 서비스 기준으로 비교할 것인가?</div><div><b>내가 선택한 접근</b>기능단위·시스템 경계·기준흐름을 설정하고 SimaPro와 ecoinvent 3.10으로 모델링.</div><div><b>나의 기여</b>연구 설계, 데이터 수집, 결과 분석 및 논문 작성 전 과정 수행.</div></div>
+<div class="brief"><div><b>문제</b>에너지 사용 방식이 다른 난방설비를 어떻게 동일한 서비스 기준으로 비교할 것인가?</div><div><b>내가 선택한 접근</b>기능단위·시스템 경계·기준흐름을 설정하고 Python 기반 LCA 소프트웨어 Brightway2로 에너지 공급·사용 단계의 배출량을 산정.</div><div><b>나의 기여</b>연구 설계, 데이터 수집, 결과 분석 및 논문 작성 전 과정 수행.</div></div>
 <details class="case-details"><summary>연구 설계와 검토 과정<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
 <h4>문제의 원인</h4><p>서로 다른 난방 시스템을 단순 연료 사용량으로 비교하면 같은 서비스에 대한 환경성 평가가 어렵습니다. 비교 목적에 맞는 기능단위와 평가 범위를 먼저 설정해야 했습니다.</p>
 <h4>해결 과정</h4>
 <ol class="workflow" aria-label="LCA 연구 수행 흐름"><li>비교 기준 설계</li><li>자료 수집</li><li>LCA 모델링</li><li>전문가 검토</li></ol>
-<ol><li>지도교수와 지열히트펌프 및 전과정평가를 결합한 독립 연구 주제를 선정했습니다.</li><li>비교조건, 시스템 경계, 기능단위 및 기준흐름을 설계하고 필요한 목록자료를 수집했습니다.</li><li>SimaPro와 ecoinvent 3.10을 활용해 두 난방설비의 배출량을 비교했습니다.</li><li>외부 전문가에게 방법론을 2차 검토받고 학위논문을 작성했습니다.</li></ol>
+<ol><li>지도교수와 지열히트펌프 및 전과정평가를 결합한 독립 연구 주제를 선정했습니다.</li><li>비교조건, 시스템 경계, 기능단위 및 기준흐름을 설계하고 필요한 목록자료를 수집했습니다.</li><li>Brightway2와 한국환경산업기술원 전력·LNG 생산 믹스 데이터를 활용해 두 난방설비의 에너지 공급·사용 단계 배출량을 비교했습니다. 설비의 제조·설치·폐기는 평가 범위에서 제외했습니다.</li><li>외부 전문가에게 방법론을 2차 검토받고 학위논문을 작성했습니다.</li></ol>
 <dl class="terms"><dt>기능단위</dt><dd>서로 다른 설비의 난방 서비스를 동일하게 비교하기 위한 기준.</dd><dt>시스템 경계</dt><dd>전과정평가에서 분석 대상에 포함하는 공정과 단계의 범위.</dd></dl>
 <div class="callout"><b>확인된 결과</b>석사학위논문 심사를 통과했습니다.</div>
 </div></details>
@@ -187,7 +187,7 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 <div class="more-body"><h4>문제</h4><p>원고와 참석자가 늦게 확정되어 프로그램북과 명찰 제작 시간이 부족했습니다.</p><h4>해결과 개인 기여</h4><p>제작 가능한 편집 요소를 먼저 준비하고 AI로 표지·배경을 제작했습니다. 마감 시간을 두고 명찰 예비 양식 약 10%를 확보해 추가 참석자에 대응했습니다.</p><h4>결과</h4><p>프로그램북을 행사에 사용했고, 현장 업무분장 혼선은 전체 브리핑으로 조정했습니다.</p></div>
 </details>
 <details class="more-card" id="case-electricity" data-category="research">
-<summary><div class="more-heading"><div><div class="case-domain">학술대회 · 전력 배출계수</div><h3>전력 배출계수 연구</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>전력 배출계수 관련 연구를 한국기후변화학회에서 포스터로 발표했습니다.</p><div class="more-result">결과: 최우수 포스터상 수상</div></summary><div class="more-body"><h4>학술 성과</h4><p>한국기후변화학회 전력 배출계수 연구 포스터 발표 및 최우수 포스터상 수상.</p></div>
+<summary><div class="more-heading"><div><div class="case-domain">학술대회 · 전력 배출계수</div><h3>전력 배출계수 연구</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>전력 배출계수 관련 연구를 한국기후변화학회에서 포스터로 발표했습니다.</p><div class="more-result">결과: 최우수 포스터상 수상</div></summary><div class="more-body"><h4>학술 성과</h4><p>한국기후변화학회 전력 배출계수 연구 포스터 발표 및 최우수 포스터상 수상.</p><h4>사용 도구</h4><p>Brightway2, ecoinvent 3.10.1, 한국전력통계.</p></div>
 </details>
 <details class="more-card" id="case-agriculture" data-category="research">
 <summary><div class="more-heading"><div><div class="case-domain">실험·자료 조사 · 국립농업과학원</div><h3>영농부산물 소각 배출특성 연구</h3></div><span class="toggle-symbol" aria-hidden="true"></span></div><p>미세먼지 배출특성 구명 및 배출계수 개발 과제의 실험과 기초자료 조사에 참여.</p><div class="more-result">수행: 시료 준비·장비 운용·배출계수 산정 지원</div></summary>
@@ -206,7 +206,7 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 <section class="section" id="capabilities" aria-labelledby="capabilities-title">
 <div class="section-head"><h2 id="capabilities-title">핵심 역량과 적용 사례</h2></div>
 <div class="capabilities">
-<article class="capability"><h3>환경성 평가 설계</h3><p>기능단위·시스템 경계·기준흐름 설정 및 SimaPro·ecoinvent 3.10 기반 LCA 모델링.</p><a href="#case-lca">지열히트펌프 LCA 사례로 이동</a></article>
+<article class="capability"><h3>환경성 평가 설계</h3><p>기능단위·시스템 경계·기준흐름 설정 및 Brightway2(Python) 기반 LCA 모델링. ecoinvent 활용, SimaPro 사용 경험.</p><a href="#case-lca">지열히트펌프 LCA 사례로 이동</a></article>
 <article class="capability"><h3>배출계수 산정·검증</h3><p>실측자료 기반 배출계수 산정, 몬테카를로 불확도 평가, GIR 산정지침 검토 및 GC 분석.</p><div class="capability-links"><a href="#case-bfg">학술지 논문 사례로 이동</a><a href="#case-national">국가 배출계수 사례로 이동</a></div></article>
 <article class="capability"><h3>연구사업·디지털 서비스 운영</h3><p>기관 협의, 연구사업 예산·정산, 시스템 요구사항 정의와 외부 개발 협업.</p><a href="#case-platform" data-reveal="case-platform">교육 플랫폼 사례로 이동</a></article>
 <article class="capability"><h3>AI 기반 업무 개선</h3><p>Claude Code·MCP 등 AI 도구를 활용해 업무에 필요한 기능을 구현하고 생성형 AI로 제작물을 준비.</p><a href="#case-ai" data-reveal="case-ai">판매 자동화 사례로 이동</a></article>
