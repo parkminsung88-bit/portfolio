@@ -89,6 +89,33 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
  .wrap{padding:0 13px}.hero-copy{padding:22px 17px}.hero-actions .btn{padding:8px 9px}
  .filter{padding:9px 10px;font-size:12px}.analysis-facts{gap:4px}.analysis-facts b{font-size:14px}
 }
+/* Figures shown on the card face */
+.evidence .interval-figure{margin:12px 0 2px;padding:13px 14px}
+.evidence .interval-figure .note{margin-top:8px;color:#59685e}
+.diagram svg{display:block;width:100%;max-width:480px;margin:0 auto;font-family:inherit}
+.diagram text{font-size:14px;fill:#1d2b23;text-anchor:middle}
+.diagram .zone-label{font-size:12.5px;fill:#405448;text-anchor:start;font-weight:650}
+.diagram .small{font-size:12px;fill:#59685e}
+.diagram .strong{font-weight:750}.diagram .on-dark{fill:#fff;font-weight:700}
+.zone-outer{fill:#f3f7ef;stroke:#c3d1bf}.zone-inner{fill:#e2ecda;stroke:#9db79a}
+.node{fill:#fff;stroke:#a9bda6}.node-main{fill:#245a3c}.node-service{fill:#d8ed9c}
+.flow{fill:none;stroke:#5b7462;stroke-width:1.6}
+.emit{fill:#c9822b;stroke:#fff;stroke-width:2}
+.figure-key{display:flex;align-items:center;gap:7px;font-size:11px!important;margin-top:8px}
+.figure-key i{width:10px;height:10px;border-radius:50%;background:#c9822b;flex:none}
+.steps{list-style:none;padding:0;margin:0 0 13px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.steps li{margin:0;position:relative;text-align:center;font-size:11px;font-weight:680;line-height:1.4;color:#33503d;word-break:keep-all}
+.steps svg{display:block;width:44px;height:44px;margin:0 auto 6px;padding:10px;border-radius:50%;background:#e2ecda;fill:none;stroke:#245a3c;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.steps li+li::before{content:"";position:absolute;top:18px;left:-7px;width:7px;height:7px;border:solid #87998a;border-width:1.6px 1.6px 0 0;transform:rotate(45deg)}
+.unit-row{display:flex;align-items:center;gap:10px;font-size:12px;color:#405448;padding-top:8px}
+.unit-row:first-of-type{border-top:1px solid #e1e7de;padding-top:11px}
+.unit-row b{margin-left:auto;color:#2c5439}
+.unit-dots{display:flex;gap:5px}.unit-dots i{width:13px;height:13px;border-radius:50%;background:#245a3c}
+.pair-key{display:flex;gap:15px;font-size:11px;color:#405448;margin-bottom:9px}
+.pair-key span{display:flex;align-items:center;gap:6px}
+.pair-key i{width:10px;height:10px;border-radius:50%;background:#245a3c}.pair-key .ref{background:#87998a}
+.pair-line{position:absolute;left:var(--low);right:calc(100% - var(--high));top:7.5px;height:2px;background:#a9bda6}
+@media(max-width:400px){.unit-dots{gap:3px}.unit-dots i{width:11px;height:11px}.diagram text{font-size:15px}.diagram .zone-label,.diagram .small{font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -125,7 +152,21 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 <div class="featured">
 <article class="case" id="case-lca">
 <div class="case-main"><p class="case-domain">전과정평가 · 석사학위논문</p><h3>지열히트펌프와 가스보일러 LCA 비교</h3><p class="case-role">연구 설계·모델링·논문 작성 | 석사 연구</p></div>
-<div class="evidence"><span class="cap">연구 성과</span><span class="big">학위논문 심사 통과</span><p>평가체계 직접 설계 · 외부 전문가 검토</p></div>
+<div class="evidence"><span class="cap">연구 성과</span><span class="big">학위논문 심사 통과</span><p>평가체계 직접 설계 · 외부 전문가 검토</p><figure class="interval-figure diagram" aria-labelledby="fig-lca"><figcaption id="fig-lca">무엇을 비교했나: 두 난방설비의 평가 범위</figcaption>
+<svg viewBox="0 0 440 250" role="img" aria-label="가스보일러는 LNG 공급과 연소, 지열히트펌프는 전력 공급과 발전 과정을 거쳐 같은 양의 난방열을 공급한다. 운영단계 경계는 발전과 두 설비를 포함하고, 에너지 공급망 포함 경계는 여기에 LNG 상류와 전력 상류를 더한다.">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 8 4 0 8z" fill="#5b7462"/></marker></defs>
+<rect class="zone-outer" x="2" y="2" width="356" height="204" rx="12"/><text class="zone-label" x="13" y="20">에너지 공급망 포함 경계</text>
+<rect class="zone-inner" x="98" y="30" width="252" height="168" rx="9"/><text class="zone-label" x="108" y="48">운영단계 경계</text>
+<path class="flow" marker-end="url(#arr)" d="M88 77H214"/><path class="flow" marker-end="url(#arr)" d="M88 160H108"/><path class="flow" marker-end="url(#arr)" d="M174 160H214"/><path class="flow" marker-end="url(#arr)" d="M142 142V96H214"/><path class="flow" marker-end="url(#arr)" d="M338 86H372"/><path class="flow" marker-end="url(#arr)" d="M338 160H372"/><path class="flow" marker-end="url(#arr)" d="M276 222V182"/>
+<rect class="node" x="10" y="60" width="78" height="36" rx="7"/><text x="49" y="83">LNG 상류</text>
+<rect class="node" x="10" y="142" width="78" height="36" rx="7"/><text x="49" y="165">전력 상류</text>
+<rect class="node" x="110" y="142" width="64" height="36" rx="7"/><text x="142" y="165">발전</text>
+<rect class="node" x="216" y="62" width="122" height="48" rx="7"/><text class="strong" x="277" y="91">가스보일러</text>
+<rect class="node-main" x="216" y="138" width="122" height="44" rx="7"/><text class="on-dark" x="277" y="165">지열히트펌프</text>
+<rect class="node-service" x="374" y="62" width="64" height="120" rx="7"/><text class="strong" x="406" y="112">같은</text><text class="strong" x="406" y="131">양의</text><text class="strong" x="406" y="150">난방열</text>
+<text class="small" x="178" y="124">보조전력</text><text class="small" x="276" y="240">땅속 열 (경계 밖)</text>
+<circle class="emit" cx="86" cy="61" r="6.5"/><circle class="emit" cx="86" cy="143" r="6.5"/><circle class="emit" cx="172" cy="143" r="6.5"/><circle class="emit" cx="336" cy="63" r="6.5"/>
+</svg><p class="figure-key"><i aria-hidden="true"></i>온실가스가 배출되는 지점</p><p class="note">학위논문의 시스템경계를 단순화해 다시 그린 그림입니다. 설비의 제조·설치·폐기와 냉매 누출은 제외했습니다.</p></figure></div>
 <div class="brief"><div><b>문제</b>에너지 사용 방식이 다른 난방설비를 어떻게 동일한 서비스 기준으로 비교할 것인가?</div><div><b>내가 선택한 접근</b>기능단위·시스템 경계·기준흐름을 설정하고 Python 기반 LCA 소프트웨어 Brightway2로 에너지 공급·사용 단계의 배출량을 산정.</div><div><b>나의 기여</b>연구 설계, 데이터 수집, 결과 분석 및 논문 작성 전 과정 수행.</div></div>
 <details class="case-details"><summary>연구 설계와 검토 과정<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
 <h4>문제의 원인</h4><p>서로 다른 난방 시스템을 단순 연료 사용량으로 비교하면 같은 서비스에 대한 환경성 평가가 어렵습니다. 비교 목적에 맞는 기능단위와 평가 범위를 먼저 설정해야 했습니다.</p>
@@ -138,7 +179,14 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 </article>
 <article class="case" id="case-bfg">
 <div class="case-main"><p class="case-domain">배출계수·불확도 · 학술지 논문</p><h3>고로가스 배출계수 및 불확도 평가</h3><p class="case-role">주제 발굴·산정·논문 심사 대응 | 2026년 게재</p></div>
-<div class="evidence"><span class="cap">논문에 공개된 산정값</span><div class="metric-pair"><div><b>73.2</b><span>탄소배출계수<br>tC/TJ</span></div><div><b>267.1</b><span>CO₂ 배출계수<br>tCO₂/TJ</span></div></div><p class="uncertainty-line"><strong>±2.7%</strong> · 95% 불확도</p><a class="paper-inline" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">공개 논문 원문 ↗</a></div>
+<div class="evidence"><span class="cap">논문에 공개된 산정값</span><div class="metric-pair"><div><b>73.2</b><span>탄소배출계수<br>tC/TJ</span></div><div><b>267.1</b><span>CO₂ 배출계수<br>tCO₂/TJ</span></div></div><p class="uncertainty-line"><strong>±2.7%</strong> · 95% 불확도</p><figure class="interval-figure" aria-labelledby="chart-title">
+<figcaption id="chart-title">탄소배출계수 비교 및 본 연구의 95% 구간 <span>tC/TJ</span></figcaption>
+<div class="plot-row"><div class="plot-label"><span>IPCC 2006 기본값</span><b>70.8</b></div><div class="plot-track" aria-hidden="true" style="--point:38.667%"><span class="plot-dot ref-dot"></span></div></div>
+<div class="plot-row"><div class="plot-label"><span>국가 고유계수 (환산)</span><b>73.5</b></div><div class="plot-track" aria-hidden="true" style="--point:56.667%"><span class="plot-dot ref-dot"></span></div></div>
+<div class="plot-row measured"><div class="plot-label"><span>본 연구</span><b>73.2</b></div><div class="plot-track" aria-hidden="true" style="--point:54.667%;--low:41.867%;--high:68.667%"><span class="plot-range"></span><span class="plot-dot"></span></div><p class="plot-envelope">95% 구간 71.28–75.30 tC/TJ</p></div>
+<div class="plot-axis" aria-hidden="true"><span>65</span><span>70</span><span>75</span><span>80</span></div>
+<p class="note">점: 각 계수의 대표값 · 선: 본 연구의 95% 구간. 분포 원자료가 없어 구간만 표시했습니다. <a class="source-link" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">출처: 한국기후변화학회지 2026, 17(4)</a></p>
+</figure><a class="paper-inline" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">공개 논문 원문 ↗</a></div>
 <div class="brief"><div><b>문제</b>기존 축적 데이터에서 연구 공백을 찾아 이미 고시된 배출계수의 연구 필요성을 설명해야 했습니다.</div><div><b>내가 선택한 접근</b>시료 분석자료로 기존 국가 고유 배출계수를 검토하고 몬테카를로 기반 불확도 평가.</div><div><b>나의 기여</b>주제 선정, 제공받은 자료 분석, 논문 작성 및 심사 의견 반영.</div></div>
 <details class="case-details"><summary>분석 방법과 심사 대응<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
 <h4>문제의 원인</h4><p>장기간 축적된 연구데이터 중 많은 부분은 이미 고시와 논문에 활용되었습니다. 고로가스 관련 학술연구 공백을 검토하고, 시료 분석을 통한 기존 배출계수의 검증 가치를 정리했습니다.</p>
@@ -146,36 +194,34 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 <div class="analysis-facts" aria-label="논문에 보고된 분석 규모 및 결과">
 <div><b>295일</b><span>분석 일평균 자료</span></div><div><b>10,000회</b><span>몬테카를로 반복</span></div><div><b>±2.7%</b><span>95% 불확도</span></div>
 </div>
-<figure class="interval-figure" aria-labelledby="chart-title">
-<figcaption id="chart-title">탄소배출계수 비교 및 본 연구의 95% 구간 <span>tC/TJ</span></figcaption>
-<div class="plot-row"><div class="plot-label"><span>IPCC 2006 기본값</span><b>70.8</b></div><div class="plot-track" aria-hidden="true" style="--point:38.667%"><span class="plot-dot ref-dot"></span></div></div>
-<div class="plot-row"><div class="plot-label"><span>국가 고유계수 (환산)</span><b>73.5</b></div><div class="plot-track" aria-hidden="true" style="--point:56.667%"><span class="plot-dot ref-dot"></span></div></div>
-<div class="plot-row measured"><div class="plot-label"><span>본 연구</span><b>73.2</b></div><div class="plot-track" aria-hidden="true" style="--point:54.667%;--low:41.867%;--high:68.667%"><span class="plot-range"></span><span class="plot-dot"></span></div><p class="plot-envelope">95% 구간 71.28–75.30 tC/TJ</p></div>
-<div class="plot-axis" aria-hidden="true"><span>65</span><span>70</span><span>75</span><span>80</span></div>
-<p class="note">점: 각 계수의 대표값 · 선: 본 연구의 95% 구간. 분포 원자료가 없어 구간만 표시했습니다. <a class="source-link" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">출처: 한국기후변화학회지 2026, 17(4)</a></p>
-</figure>
 <div class="callout"><b>검증 가능한 결과</b>탄소배출계수 73.2 tC/TJ, CO₂ 배출계수 267.1 tCO₂/TJ를 산정하고 불확도를 정량화했습니다. 국가 고유 탄소배출계수 대비 약 0.4% 낮으며, IPCC 2006 기본값 대비 약 3.4% 높습니다. 한국기후변화학회지 2026년 17권 4호 745–751쪽 게재.</div><p class="note">0.4%는 연구 비교값이지 감축률이나 개선율이 아닙니다. 국가 고유계수와의 근접성도 독립 검증을 의미하지 않으며, 연구의 의의는 사업장 단위 산정 과정과 불확도의 공개입니다.</p><a class="paper-inline" href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">게재 논문 확인 ↗</a>
 </div></details>
 </article>
 <article class="case" id="case-electricity">
 <div class="case-main"><p class="case-domain">전과정평가 · 전력 배출계수 · 학술대회 포스터</p><h3>한국 전력 배출계수 재산정</h3><p class="case-role">주제 선정·자료 수집·계산·포스터 작성 | 제1저자, 2026년 발표</p></div>
-<div class="evidence"><span class="cap">포스터에 발표한 산정값 (소비단 기준)</span><div class="metric-pair"><div><b>0.5594</b><span>전력 배출계수<br>kgCO₂eq/kWh</span></div><div><b>−13.61%</b><span>ecoinvent 원본<br>0.6475 대비 차이</span></div></div><p class="uncertainty-line"><strong>최우수 포스터상</strong> · 한국기후변화학회</p></div>
-<div class="brief"><div><b>문제</b>국제 LCA 데이터베이스 ecoinvent의 한국 전력 데이터는 발전 비중·열효율·송배전 손실률이 국내 통계와 달랐습니다.</div><div><b>내가 선택한 접근</b>한국전력통계로 세 가지 값을 바꾸고 Brightway2로 소비단 1 kWh의 배출계수를 다시 산정.</div><div><b>나의 기여</b>주제 선정, 통계·데이터베이스 자료 수집, 계산, 포스터 작성.</div></div>
-<details class="case-details"><summary>보정 방법과 결과 비교<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
-<h4>문제의 원인</h4><p>ecoinvent의 한국 전력시장 데이터는 국제에너지기구(IEA) 2020년 자료를 바탕으로 만들어져 국내 통계와 전원 구성이 다릅니다. 전력을 많이 쓰는 제품이나 설비를 평가할 때 이 차이가 결과에 그대로 반영됩니다.</p>
-<h4>해결 과정</h4>
-<ol class="workflow" aria-label="전력 배출계수 재산정 흐름"><li>원본 데이터 검토</li><li>국내 통계 수집</li><li>비중·효율·손실 보정</li><li>산정·비교</li></ol>
-<ol><li>ecoinvent 3.10.1의 한국 전력 공정을 한국전력통계 제90호(2020년 실적)와 비교했습니다.</li><li>발전 비중과 함께 유연탄 열효율은 33.10%에서 38.91%로, LNG 복합은 52.50%에서 47.01%로 바꿨습니다.</li><li>송배전 손실률은 1.32%에서 3.54%로 바꿨습니다.</li><li>IPCC 2021 GWP100 기준으로 산정하고, ecoinvent 원본과 한국환경산업기술원(KEITI) 값과 비교했습니다.</li></ol>
-<div class="analysis-facts" aria-label="전원별 배출 기여도 상위 3개">
-<div><b>48.1%</b><span>석탄 기여도</span></div><div><b>33.1%</b><span>천연가스 기여도</span></div><div><b>10.2%</b><span>원자력 기여도</span></div>
-</div>
-<figure class="interval-figure" aria-labelledby="chart-elec">
+<div class="evidence"><span class="cap">포스터에 발표한 산정값 (소비단 기준)</span><div class="metric-pair"><div><b>0.5594</b><span>전력 배출계수<br>kgCO₂eq/kWh</span></div><div><b>−13.61%</b><span>ecoinvent 원본<br>0.6475 대비 차이</span></div></div><p class="uncertainty-line"><strong>최우수 포스터상</strong> · 한국기후변화학회</p><figure class="interval-figure" aria-labelledby="chart-elec">
 <figcaption id="chart-elec">소비단 전력 배출계수 비교 <span>kgCO₂eq/kWh</span></figcaption>
 <div class="plot-row"><div class="plot-label"><span>KEITI</span><b>0.5304</b></div><div class="plot-track" aria-hidden="true" style="--point:20.267%"><span class="plot-dot ref-dot"></span></div></div>
 <div class="plot-row measured"><div class="plot-label"><span>본 연구</span><b>0.5594</b></div><div class="plot-track" aria-hidden="true" style="--point:39.6%"><span class="plot-dot"></span></div></div>
 <div class="plot-row"><div class="plot-label"><span>ecoinvent 3.10.1 원본</span><b>0.6475</b></div><div class="plot-track" aria-hidden="true" style="--point:98.333%"><span class="plot-dot ref-dot"></span></div></div>
 <div class="plot-axis" aria-hidden="true"><span>0.50</span><span>0.55</span><span>0.60</span><span>0.65</span></div>
 <p class="note">출처: 한국기후변화학회 2026 상반기 학술대회 포스터. 축은 0.50에서 시작합니다.</p>
+</figure></div>
+<div class="brief"><div><b>문제</b>국제 LCA 데이터베이스 ecoinvent의 한국 전력 데이터는 발전 비중·열효율·송배전 손실률이 국내 통계와 달랐습니다.</div><div><b>내가 선택한 접근</b>한국전력통계로 세 가지 값을 바꾸고 Brightway2로 소비단 1 kWh의 배출계수를 다시 산정.</div><div><b>나의 기여</b>주제 선정, 통계·데이터베이스 자료 수집, 계산, 포스터 작성.</div></div>
+<details class="case-details"><summary>보정 방법과 결과 비교<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
+<h4>문제의 원인</h4><p>ecoinvent의 한국 전력시장 데이터는 국제에너지기구(IEA) 2020년 자료를 바탕으로 만들어져 국내 통계와 전원 구성이 다릅니다. 전력을 많이 쓰는 제품이나 설비를 평가할 때 이 차이가 결과에 그대로 반영됩니다.</p>
+<h4>해결 과정</h4>
+<ol class="workflow" aria-label="전력 배출계수 재산정 흐름"><li>원본 데이터 검토</li><li>국내 통계 수집</li><li>비중·효율·손실 보정</li><li>산정·비교</li></ol>
+<ol><li>ecoinvent 3.10.1의 한국 전력 공정을 한국전력통계 제90호(2020년 실적)와 비교했습니다.</li><li>발전 비중과 함께 유연탄 열효율은 33.10%에서 38.91%로, LNG 복합은 52.50%에서 47.01%로 바꿨습니다.</li><li>송배전 손실률은 1.32%에서 3.54%로 바꿨습니다.</li><li>IPCC 2021 GWP100 기준으로 산정하고, ecoinvent 원본과 한국환경산업기술원(KEITI) 값과 비교했습니다.</li></ol>
+<figure class="interval-figure" aria-labelledby="chart-eff">
+<figcaption id="chart-eff">화력발전 열효율 보정 전후 <span>%</span></figcaption>
+<div class="pair-key"><span><i class="ref" aria-hidden="true"></i>ecoinvent 원본</span><span><i aria-hidden="true"></i>한국전력통계</span></div>
+<div class="plot-row"><div class="plot-label"><span>유연탄</span><b>33.10% → 38.91%</b></div><div class="plot-track" aria-hidden="true" style="--low:10.333%;--high:29.700%"><span class="pair-line"></span><span class="plot-dot ref-dot" style="--point:10.333%"></span><span class="plot-dot" style="--point:29.700%"></span></div></div>
+<div class="plot-row"><div class="plot-label"><span>LNG 기력</span><b>32.00% → 35.89%</b></div><div class="plot-track" aria-hidden="true" style="--low:6.667%;--high:19.633%"><span class="pair-line"></span><span class="plot-dot ref-dot" style="--point:6.667%"></span><span class="plot-dot" style="--point:19.633%"></span></div></div>
+<div class="plot-row"><div class="plot-label"><span>LNG 복합</span><b>52.50% → 47.01%</b></div><div class="plot-track" aria-hidden="true" style="--low:56.700%;--high:75.000%"><span class="pair-line"></span><span class="plot-dot ref-dot" style="--point:75.000%"></span><span class="plot-dot" style="--point:56.700%"></span></div></div>
+<div class="plot-row"><div class="plot-label"><span>유류</span><b>32.10% → 36.08%</b></div><div class="plot-track" aria-hidden="true" style="--low:7.000%;--high:20.267%"><span class="pair-line"></span><span class="plot-dot ref-dot" style="--point:7.000%"></span><span class="plot-dot" style="--point:20.267%"></span></div></div>
+<div class="plot-axis" aria-hidden="true"><span>30</span><span>40</span><span>50</span><span>60</span></div>
+<p class="note">출처: 한국기후변화학회 2026 상반기 학술대회 포스터. 축은 30%에서 시작합니다.</p>
 </figure>
 <div class="callout"><b>확인된 결과</b>소비단 배출계수 0.5594 kgCO₂eq/kWh를 산정했습니다. ecoinvent 원본보다 13.61% 낮고 KEITI 값보다 약 5.5% 높습니다. 이 포스터로 최우수 포스터상을 받았습니다.</div>
 <p class="note">13.61%는 데이터 보정에 따른 산정값의 차이이며 온실가스 감축률이 아닙니다. 단일 연도 통계를 사용했고, 일부 전원은 유사 공정으로 대체했습니다. 학술대회 포스터로 발표한 연구입니다.</p>
@@ -183,11 +229,13 @@ section.section{padding-top:48px}.section-head{display:flex;align-items:flex-end
 </article>
 <article class="case" id="case-national">
 <div class="case-main"><p class="case-domain">자료 확보·검증 · 한국에너지공단</p><h3>국가 온실가스 배출계수 개발</h3><p class="case-role">발전소 섭외·시료 채취·GC 분석·배출계수 계산 | 2025–2026</p></div>
-<div class="evidence"><span class="cap">2년간 현장 측정 규모</span><span class="big">가스복합발전소 누적 19개 호기</span><p>모든 호기 직접 방문 · 2025년 10개, 2026년 9개</p></div>
+<div class="evidence"><span class="cap">2년간 현장 측정 규모</span><span class="big">가스복합발전소 누적 19개 호기</span><p>모든 호기 직접 방문</p><figure class="interval-figure" aria-labelledby="fig-nat"><figcaption id="fig-nat">직접 수행한 과정과 연도별 측정 호기 수</figcaption>
+<ol class="steps"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12h-9l-4 4v-4H4zM8 8.5h8M8 11.5h5"/></svg>발전소 섭외</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21h16M8 21l1-11h6l1 11M8.6 14h6.8M12 7c0-2 3-1.5 3-4"/></svg>시료 채취</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M3 17h3l2-7 2 7h2l2.5-13L17 17h4"/></svg>GC 분석</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 16.5h.01M12 16.5h.01M15 16.5h.01"/></svg>배출계수 계산</li></ol>
+<div class="unit-row"><span>2025년</span><span class="unit-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>10개 호기</b></div><div class="unit-row"><span>2026년</span><span class="unit-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>9개 호기</b></div></figure></div>
 <div class="brief"><div><b>문제</b>발전소 자료 확보에 제약이 있고, 배출계수 신뢰성을 최소표본수 외의 근거로 설명할 필요가 있었습니다.</div><div><b>내가 선택한 접근</b>동의를 얻은 협조 사례를 활용해 자료를 확보하고 공식 GIR 산정지침에 맞춰 검토 범위를 확대.</div><div><b>나의 기여</b>발전소 섭외, 배기가스 시료 채취, GC 분석, 배출계수 계산과 검증자료 초안 작성. 계획·예산·보고서는 공동 수행.</div></div>
 <details class="case-details"><summary>협의·실험·검증 대응 과정<span class="toggle-symbol" aria-hidden="true"></span></summary><div class="case-body">
 <h4>문제의 원인</h4><p>신규 발전소 담당자는 기존 협조 실적을 알지 못하거나 자료 제공을 부담스러워했습니다. 검증자료는 최소표본수 검토에 집중되어 있었습니다.</p>
-<h4>해결 과정</h4><ol class="workflow" aria-label="국가 배출계수 연구 수행 흐름"><li>발전소 섭외</li><li>시료 채취·GC 분석</li><li>배출계수 계산</li><li>지침 검토</li></ol><ol><li>협조한 발전소에 자료 공유 동의를 받아 같은 발전사 내 담당자에게 협조 사례를 설명했습니다.</li><li>가스복합발전소를 직접 방문해 굴뚝 배기가스 시료를 채취했습니다. 2025년 10개, 2026년 9개로 누적 19개 호기입니다.</li><li>외부 실험실 일정에 맞춰 약 5일 동안 하루 12시간씩 GC 분석을 수행하고 기존 산정체계에 따라 메탄(CH₄)·아산화질소(N₂O) 배출계수를 계산했습니다.</li><li>온실가스종합정보센터(GIR)의 산정지침을 조사해 최소표본수 중심 초안에서 공식 지침 기반 검증 근거로 범위를 넓혔습니다.</li><li>외부 기관 장비로 석탄 시료의 발열량·원소·공업분석을 직접 수행하고, 석탄류 발열량 자료와 발전시설 배출계수 불확도 산정자료를 작성했습니다.</li><li>수소 충전소 LCA를 위해 공정별 설문지를 만들고 현장을 방문해 기초자료를 모았습니다. 배출계수 계산은 협력기관이 맡았습니다.</li><li>박사 연구원과 계획·예산·보고서를 공동 진행하고 내부 검토를 받았습니다.</li></ol>
+<h4>해결 과정</h4><ol><li>협조한 발전소에 자료 공유 동의를 받아 같은 발전사 내 담당자에게 협조 사례를 설명했습니다.</li><li>가스복합발전소를 직접 방문해 굴뚝 배기가스 시료를 채취했습니다. 2025년 10개, 2026년 9개로 누적 19개 호기입니다.</li><li>외부 실험실 일정에 맞춰 약 5일 동안 하루 12시간씩 GC 분석을 수행하고 기존 산정체계에 따라 메탄(CH₄)·아산화질소(N₂O) 배출계수를 계산했습니다.</li><li>온실가스종합정보센터(GIR)의 산정지침을 조사해 최소표본수 중심 초안에서 공식 지침 기반 검증 근거로 범위를 넓혔습니다.</li><li>외부 기관 장비로 석탄 시료의 발열량·원소·공업분석을 직접 수행하고, 석탄류 발열량 자료와 발전시설 배출계수 불확도 산정자료를 작성했습니다.</li><li>수소 충전소 LCA를 위해 공정별 설문지를 만들고 현장을 방문해 기초자료를 모았습니다. 배출계수 계산은 협력기관이 맡았습니다.</li><li>박사 연구원과 계획·예산·보고서를 공동 진행하고 내부 검토를 받았습니다.</li></ol>
 <div class="callout"><b>확인된 결과</b>누적 19개 호기의 현장 측정을 마치고 대부분의 발전소 자료를 확보했습니다. 공식 산정지침을 반영한 검증 대응자료도 마련해 내부 검토를 받았습니다.</div>
 <p class="note">기존 연구체계 내에서 수행한 역할이며, 해당 검증자료는 주관기관 제출 전 단계입니다. 일부 자료는 기업 기밀·담당자 연락 문제로 확보하지 못했습니다.</p>
 </div></details>
