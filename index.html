@@ -11,17 +11,21 @@
 <meta property="og:url" content="https://parkminsung88-bit.github.io/portfolio/">
 <link rel="canonical" href="https://parkminsung88-bit.github.io/portfolio/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%231f5c3d%27/%3E%3Cpath d=%27M14 46h36M20 46V30M32 46V18M44 46V36%27 stroke=%27%23fff%27 stroke-width=%276%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{--ink:#191c1a;--sub:#5a605c;--rule:#d9dcd9;--green:#1f6b45;--gray:#9aa19c}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 "Pretendard Variable","Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4,p,ol,ul,dl,dd,figure{margin:0;padding:0}
 h1,h2,h3,h4{line-height:1.35;letter-spacing:-.02em}
 a{color:inherit;text-decoration:underline;text-decoration-color:var(--gray);text-underline-offset:4px}
 a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:#fff;padding:10px;z-index:9}
+.skip{position:absolute;left:8px;top:8px;padding:10px;background:#fff;z-index:9;transform:translateY(-80px)}.skip:focus{transform:none}
+::selection{background:#cfe3d7}
+h1,h2,h3{text-wrap:balance}p,dd,li{text-wrap:pretty}
 
 .page{display:grid;grid-template-columns:216px minmax(0,1fr);column-gap:64px;max-width:1240px;margin:0 auto;padding:0 32px}
 .side{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:56px 4px 32px;font-size:15px;line-height:1.5}
@@ -32,36 +36,41 @@ a:hover{text-decoration-color:currentColor}
 .side a.now{color:var(--green);font-weight:700}
 main{padding:52px 0 0}
 
-h1{font-size:44px;letter-spacing:-.04em;line-height:1.2}
-h1 span{font-size:17px;font-weight:400;letter-spacing:0;color:var(--sub);margin-left:10px}
-.lead{font-size:19px;line-height:1.7;margin:14px 0 34px;max-width:40em}
-.cv{border-top:2px solid var(--ink)}
+h1{font-size:60px;font-weight:800;letter-spacing:-.04em;line-height:1.1}
+h1 span{font-size:20px;font-weight:400;letter-spacing:0;color:var(--sub);margin-left:14px}
+.lead{font-size:21px;line-height:1.65;letter-spacing:-.01em;margin:20px 0 40px;max-width:33em}
+.cv{border-top:1px solid var(--rule)}
 .cv>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--rule)}
-.cv dt{font-weight:600;font-size:15px}
-.cv dd{font-size:15px}.cv p{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px}.cv p+p{margin-top:5px}
+.cv dt{font-weight:600}
+.cv p{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px}.cv p+p{margin-top:5px}
 .cv p>span:last-child:not(:first-child){color:var(--sub);text-align:right;font-variant-numeric:tabular-nums}
 
-section{margin-bottom:76px;scroll-margin-top:20px}
+section{margin-bottom:104px;scroll-margin-top:28px}
 .bar-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
-h2{font-size:26px}
+h2{font-size:30px;font-weight:800;letter-spacing:-.03em}
 .all{font:inherit;font-size:14px;color:var(--sub);background:none;border:0;padding:4px 0;cursor:pointer}.all:hover{color:var(--ink);text-decoration:underline}
 
 .item{border-bottom:1px solid var(--rule);scroll-margin-top:12px}
-.item>summary{cursor:pointer;list-style:none;position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:32px;align-items:baseline;padding:17px 48px 17px 0}
+.item>summary{cursor:pointer;list-style:none;position:relative;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr);column-gap:28px;align-items:baseline;padding:17px 48px 17px 0}
 .item>summary::-webkit-details-marker{display:none}
 .item>summary::before,.item>summary::after{content:"";position:absolute;right:6px;top:50%;width:17px;height:2px;margin-top:-1px;background:var(--ink)}
 .item>summary::after{transform:rotate(90deg)}
 .item[open]>summary::after{transform:none}
 .item>summary:hover h3{color:var(--green)}
-.item h3{font-size:17px;font-weight:600}
+.item h3{font-size:18px;font-weight:600}
 .d{font-size:15px;color:var(--sub);line-height:1.65}
-.study>summary{grid-template-columns:minmax(0,1fr) 300px;align-items:center;padding:24px 48px 24px 0}
-.study h3{font-size:21px;font-weight:700}
-.t,.t small,.t .d{display:block}.t small{font-size:13px;color:var(--sub);margin-bottom:3px}.t .d{margin-top:7px}
-.n{display:grid;grid-template-columns:1fr 1fr;gap:18px;font-size:13px;line-height:1.45;color:var(--sub)}
-.n b{display:block;font-size:25px;line-height:1.3;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}.n b small{font-size:15px;letter-spacing:0;margin-left:1px}
-.body{padding:8px 0 40px}
-.sub{margin-left:calc((100% - 80px)*5/11 + 32px);padding:0 48px 22px 0;font-size:15px}
+.study>summary{grid-template-columns:288px minmax(0,1fr);column-gap:36px;row-gap:22px;grid-template-rows:auto 1fr;align-items:start;padding:36px 56px 36px 0}
+.study>summary::before,.study>summary::after{top:50px}
+.study h3{font-size:23px;font-weight:700;letter-spacing:-.025em}
+.thumb{grid-row:span 2;display:block;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--rule);background:#fff}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.thumb.fit img{object-fit:contain;object-position:center;padding:14px}
+.study>summary:hover .thumb{border-color:var(--green)}
+.t,.t .m,.t .d{display:block}.t .m{font-size:15px;color:var(--sub);margin-top:6px}.t .d{font-size:16px;color:var(--ink);margin-top:12px}
+.n{display:grid;grid-template-columns:repeat(2,minmax(0,200px));gap:18px;font-size:14px;line-height:1.5;color:var(--sub)}
+.n b{display:block;font-size:32px;font-weight:700;line-height:1.25;letter-spacing:-.035em;color:var(--green);white-space:nowrap;font-variant-numeric:tabular-nums}.n b small{font-size:16px;font-weight:600;letter-spacing:-.01em;margin-left:2px}
+.body{padding:12px 0 56px}
+.sub{margin-left:calc((100% - 76px)*3/8 + 28px);padding:0 48px 22px 0;font-size:15px}
 .sub p+p{margin-top:9px}
 .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:48px}
 .text p+p{margin-top:12px}
@@ -74,7 +83,8 @@ h2{font-size:26px}
 figure+figure{margin-top:38px}
 figcaption{font-weight:700;font-size:15px;line-height:1.5;margin-bottom:14px}
 figcaption span{font-weight:400;color:var(--sub);font-size:13px;margin-left:6px}
-.src{font-size:13px;line-height:1.6;color:var(--sub);margin-top:12px}
+.src{font-size:14px;line-height:1.6;color:var(--sub);margin-top:12px}
+.big{margin-top:26px}.big a{color:var(--green);font-weight:600;margin-right:6px}.figs .big{margin-top:34px}.big+figure{margin-top:40px}
 .key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--sub);margin-bottom:12px}
 .key i{display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--gray)}
 .key .on{background:var(--green)}.key .dot{border-radius:50%}.key .em{background:#c9822b;border-radius:50%}
@@ -106,7 +116,6 @@ figcaption span{font-weight:400;color:var(--sub);font-size:13px;margin-left:6px}
 .text>figure{margin-top:30px}
 
 .shot img{display:block;width:100%;height:auto;border:1px solid var(--rule)}.shot .src{margin-top:8px}
-.text .shot{margin-top:26px}.tall{max-width:236px}
 .sub .shot{margin-top:18px}.sub .small{max-width:180px}
 .learn{margin-top:22px}.learn h4{font-size:15px;margin-bottom:4px}
 .share{display:grid;grid-template-columns:132px 1fr;gap:7px 14px;font-size:14px;align-items:center}
@@ -119,9 +128,11 @@ tbody th{font-weight:400}td:last-child{padding-right:0}
 .units{display:grid;grid-template-columns:132px 1fr auto;gap:8px 14px;font-size:14px;align-items:center}
 .units b{font-variant-numeric:tabular-nums}.units span+b{text-align:right}.units span{display:flex;gap:5px}.units i{width:14px;height:14px;background:var(--green)}
 
-.list{font-size:15px}
-.list td:first-child{width:104px;color:var(--sub);white-space:nowrap}.list td:last-child{width:270px;color:var(--sub)}
-.list td{padding:12px 20px 12px 0}
+.proj{list-style:none}
+.proj li{display:grid;grid-template-columns:minmax(0,1fr) 160px 156px;column-gap:20px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.proj span+span{color:var(--sub)}.proj span:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rec{border-top:0}.rec>div{padding:18px 0}.rec p{display:block}.rec p+p{margin-top:14px}
+.rec p>span{display:block}.rec p>span:first-child{font-weight:500}.rec p>span:last-child:not(:first-child){text-align:left;font-size:15px}
 footer{font-size:14px;color:var(--sub);padding-bottom:36px}
 
 @media(max-width:960px){
@@ -131,21 +142,22 @@ footer{font-size:14px;color:var(--sub);padding-bottom:36px}
 main{padding-top:36px}
 }
 @media(max-width:760px){
-h1{font-size:36px}.lead{font-size:17px}
+h1{font-size:46px}h1 span{font-size:17px;margin-left:10px}.lead{font-size:18px;margin:16px 0 30px}
 .cv>div{grid-template-columns:1fr;gap:4px}.cv dt{color:var(--sub);font-weight:400;font-size:14px}.cv p{grid-template-columns:1fr;gap:0}.cv p>span:last-child:not(:first-child){text-align:left;font-size:14px}
-section{margin-bottom:58px}h2{font-size:23px}
+section{margin-bottom:72px}h2{font-size:26px}
 .item>summary,.study>summary,.cols{grid-template-columns:minmax(0,1fr);row-gap:4px}
 .item>summary,.study>summary{padding-right:40px}
-.item>summary::before,.item>summary::after{top:31px}.study>summary::before,.study>summary::after{top:63px}
-.study h3{font-size:19px}.n{margin-top:12px;gap:14px}.n b{font-size:23px}
+.item>summary::before,.item>summary::after{top:31px}
+.study>summary{padding:26px 0;row-gap:16px;grid-template-rows:none}.study>summary::before,.study>summary::after{top:auto;bottom:46px;right:4px}
+.thumb{grid-row:auto;aspect-ratio:16/10}.study h3{font-size:21px}.n{grid-template-columns:repeat(2,minmax(0,1fr));padding-right:34px;gap:14px}.n b{font-size:27px}
+.proj li{grid-template-columns:minmax(0,1fr) auto;row-gap:2px}.proj li span:first-child{grid-column:1/-1}.proj span+span{font-size:15px}
 .sub{margin-left:0;padding-right:0}
 .figs{margin-top:30px}.notes{row-gap:22px}
 .units{grid-template-columns:60px 1fr auto}.share{grid-template-columns:92px 1fr}.bars{grid-template-columns:92px 1fr}.dots{grid-template-columns:92px 1fr 94px;gap:0 10px;font-size:13.5px}
 .scope text{font-size:14.5px}.scope .z{font-size:13.5px}
-.list tr{display:block;padding:11px 0;border-bottom:1px solid var(--rule)}.list td,.list td:first-child,.list td:last-child{display:block;width:auto;padding:0;border:0}
-.list td:first-child{font-size:13px}.list td:last-child{font-size:14px}
 }
 @media(max-width:380px){.units span{gap:3px}.units i{width:11px;height:11px}}
+@media(prefers-reduced-motion:no-preference){@supports selector(::details-content){.item{interpolate-size:allow-keywords}.item::details-content{height:0;overflow:clip;transition:height .32s cubic-bezier(.16,1,.3,1),content-visibility .32s allow-discrete}.item[open]::details-content{height:auto}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.side,.all,.item>summary::before,.item>summary::after{display:none}.page{display:block}figure,.item:not(.study){break-inside:avoid}body{font-size:10.5pt}}
 .intro{margin:16px 0 4px;color:var(--sub,#5b625d)}
@@ -157,6 +169,7 @@ section{margin-bottom:58px}h2{font-size:23px}
 <nav class="side" aria-label="주 메뉴"><strong>박민성</strong><ul>
 <li><a href="#about">소개</a></li>
 <li><a href="#research">대표 연구</a><ul><li><a href="#case-lca">지열히트펌프 LCA</a></li><li><a href="#case-bfg">고로가스 배출계수</a></li><li><a href="#case-electricity">전력 배출계수</a></li><li><a href="#case-national">국가 배출계수</a></li></ul></li>
+<li><a href="#projects">참여 과제</a></li>
 <li><a href="#office">행정실장 업무</a><ul><li><a href="#case-contract">계약과 예산</a></li><li><a href="#case-corp">회계와 법인 운영</a></li><li><a href="#case-platform">교육 플랫폼</a></li><li><a href="#case-forum">포럼</a></li></ul></li>
 <li><a href="#more">그 밖의 활동</a><ul><li><a href="#case-agriculture">영농부산물 연구</a></li><li><a href="#case-teaching">직업 교육 강의</a></li><li><a href="#case-ai">판매 자동화</a></li><li><a href="#case-archive">자료 아카이브</a></li></ul></li>
 <li><a href="#record">논문·발표·수상</a></li></ul></nav>
@@ -166,7 +179,6 @@ section{margin-bottom:58px}h2{font-size:23px}
 <dl class="cv">
 <div><dt>학력</dt><dd><p><span>세종대학교 대학원 기후에너지융합학과 석사과정, 졸업 예정</span><span>2025.03-현재</span></p><p><span>세종대학교 환경에너지공간융합학과 학사</span><span>2019.03-2025.02</span></p></dd></div>
 <div><dt>경력</dt><dd><p><span>한국기후환경원 행정실장</span><span>2025.06-현재</span></p></dd></div>
-<div><dt>참여 과제</dt><dd><p><span>2026년 에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발, 한국에너지공단</span><span>2026</span></p><p><span>2025년 에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발, 한국에너지공단</span><span>2025.06-2026.01</span></p><p><span>영농부산물 소각에 의한 미세먼지 배출특성 구명 및 배출계수 개발, 국립농업과학원</span><span>2025-2026</span></p><p><span>기후·대기 측정치를 활용한 인벤토리 분석 고도화 방안 연구, 온실가스종합정보센터</span><span>2026.05-2026.12</span></p><p><span>전환 기후리스크 분석 및 재무적 영향 예측, 한국환경산업기술원</span><span>2026-현재</span></p><p><span>2026년 IPCC 대응 방안 연구, 기상청</span><span>2026</span></p><p><span>2025년 IPCC 대응 방안 연구, 기상청</span><span>2025</span></p><p><span>(반도체/디스플레이 산업계) 비이산화탄소 온실가스 배출계수 개발, 한국환경산업기술원</span><span>2025-2026</span></p><p><span>온실가스 감축 정책 및 기후테크 융합 연구와 전문인력 양성, 한국환경보전원</span><span>2025</span></p></dd></div>
 <div><dt>조교</dt><dd><p><span>논문연구방법론(대학원), 지구환경과 기후변화(학부)</span><span>2025-2026</span></p></dd></div>
 <div><dt>수상·자격</dt><dd><p><span>한국기후변화학회 최우수포스터논문상</span><span>2026.12</span></p><p><span>온실가스배출권관리사 1급</span><span>2026.07</span></p></dd></div>
 <div><dt>도구</dt><dd><p style="display:block">Brightway2(Python), ecoinvent, SimaPro(사용 경험), 몬테카를로 시뮬레이션, GC, Excel, Claude Code, MCP, IRIS, 나라장터</p></dd></div>
@@ -174,10 +186,10 @@ section{margin-bottom:58px}h2{font-size:23px}
 
 <section id="research"><div class="bar-h"><h2>대표 연구</h2><button class="all" type="button" hidden>모두 펼치기</button></div>
 <details class="item study" id="case-lca">
-<summary><span class="t"><small>석사학위논문</small><h3>지열히트펌프와 가스보일러의 온실가스 배출량 비교</h3><span class="d">같은 난방을 할 때 지열히트펌프의 배출량이 얼마나 적은지 계산했습니다.</span></span><span class="n"><span><b>27.0<small>% 적음</small></b>운영단계</span><span><b>23.7<small>% 적음</small></b>공급과정 포함</span></span></summary>
+<summary><span class="thumb"><img src="images/poster-heatpump.jpg" width="1400" height="1979" alt="지열히트펌프 전과정평가 포스터"></span><span class="t"><h3>전과정평가에 의한 지열히트펌프의 온실가스 감축 특성 연구</h3><span class="m">석사학위논문, 2026</span><span class="d">같은 난방을 할 때 지열히트펌프의 배출량이 가스보일러보다 얼마나 적은지 계산했습니다.</span></span><span class="n"><span><b>27.0<small>% 적음</small></b>운영단계</span><span><b>23.7<small>% 적음</small></b>공급과정 포함</span></span></summary>
 <div class="body"><div class="cols"><div class="text"><p>지열히트펌프는 전기를, 가스보일러는 LNG를 씁니다. 연료 사용량만으로는 비교할 수 없어서 난방공간 1m²에 1년 동안 제공하는 난방서비스를 기준으로 삼았습니다.</p><p>지열히트펌프의 배출량이 운영단계에서 27.0%, LNG와 전력의 공급과정까지 넣으면 23.7% 적었습니다. 중부지역 공공기관 업무용 건물의 난방을 기준으로 한 결과입니다.</p>
 <dl class="facts"><div><dt>시기</dt><dd>2026년 심사 통과</dd></div><div><dt>맡은 일</dt><dd>연구 설계부터 계산, 논문 작성까지 전 과정</dd></div><div><dt>도구·자료</dt><dd>Brightway2(Python), 한국환경산업기술원 전력·LNG 데이터</dd></div><div><dt>발표</dt><dd>한국기후변화학회 포스터(2026 하반기), 세종대 공동학술대회 구두 발표(2026.12)</dd></div></dl>
-<div class="learn"><h4>중점을 둔 일</h4><p>두 설비를 같은 기준에서 비교할 조건을 정하는 데 가장 공을 들였습니다. 기능단위와 시스템경계를 먼저 정하고 외부 전문가에게 두 차례 검토받았습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>감축률은 계산에 넣은 범위에 따라 달라집니다. 그래서 운영단계 결과와 공급과정을 포함한 결과를 함께 제시했습니다.</p></div><figure class="shot tall"><a href="images/poster-heatpump.jpg" target="_blank" rel="noopener"><img src="images/poster-heatpump.jpg" width="1400" height="1979" loading="lazy" alt="지열히트펌프 전과정평가 학술대회 포스터" onerror="this.closest('figure').remove()"></a><p class="src">한국기후변화학회 2026 하반기 포스터</p></figure></div>
+<div class="learn"><h4>중점을 둔 일</h4><p>두 설비를 같은 기준에서 비교할 조건을 정하는 데 가장 공을 들였습니다. 기능단위와 시스템경계를 먼저 정하고 외부 전문가에게 두 차례 검토받았습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>감축률은 계산에 넣은 범위에 따라 달라집니다. 그래서 운영단계 결과와 공급과정을 포함한 결과를 함께 제시했습니다.</p></div><p class="src big"><a href="images/poster-heatpump.jpg" target="_blank" rel="noopener">포스터 크게 보기</a> 한국기후변화학회 2026 하반기</p></div>
 <div class="figs">
 <figure aria-labelledby="f1"><figcaption id="f1">난방 1m²당 연간 온실가스 배출량<span>kgCO₂eq/(m²·yr)</span></figcaption>
 <div class="key"><span><i></i>가스보일러</span><span><i class="on"></i>지열히트펌프</span></div>
@@ -201,7 +213,7 @@ section{margin-bottom:58px}h2{font-size:23px}
 <p class="src">학위논문의 시스템경계를 단순하게 다시 그렸습니다. 설비의 제조·설치·폐기, 냉매 누출, 냉방과 급탕은 제외했습니다.</p></figure>
 </div></div></div></details>
 <details class="item study" id="case-bfg">
-<summary><span class="t"><small>학술지 논문</small><h3>고로가스 배출계수와 불확도</h3><span class="d">실측자료로 배출계수를 다시 계산하고 그 값이 얼마나 확실한지 평가했습니다.</span></span><span class="n"><span><b>73.2</b>tC/TJ, 탄소배출계수</span><span><b>±2.7<small>%</small></b>95% 불확도</span></span></summary>
+<summary><span class="thumb"><img src="images/poster-bfg.jpg" width="1300" height="1858" alt="고로가스 탄소배출계수 포스터"></span><span class="t"><h3>고로가스의 탄소배출계수와 이산화탄소 배출계수 개발 및 불확도 평가</h3><span class="m">한국기후변화학회지 17(4), 2026, 제1저자</span><span class="d">실측자료로 배출계수를 다시 계산하고 그 값이 얼마나 확실한지 평가했습니다.</span></span><span class="n"><span><b>73.2</b>tC/TJ, 탄소배출계수</span><span><b>±2.7<small>%</small></b>95% 불확도</span></span></summary>
 <div class="body"><div class="cols"><div class="text"><p>고로가스는 이미 고시된 배출계수가 있지만 학술 연구는 드물었습니다. 연구실에 쌓인 실측자료로 탄소배출계수와 CO₂ 배출계수를 다시 계산하고, 그 값이 얼마나 확실한지 함께 제시했습니다.</p><p>국가 고유계수보다 약 0.4% 낮고 IPCC 2006 기본값보다 약 3.4% 높습니다.</p>
 <dl class="facts"><div><dt>시기</dt><dd>2026년 8월 게재</dd></div><div><dt>맡은 일</dt><dd>주제 발굴부터 분석, 논문 작성, 심사 대응까지 전 과정</dd></div><div><dt>도구·자료</dt><dd>일평균 295일분, 몬테카를로 시뮬레이션 10,000회</dd></div><div><dt>원문</dt><dd><a href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">한국기후변화학회지 17(4), 745-751</a></dd></div></dl>
 <div class="learn"><h4>중점을 둔 일</h4><p>이미 고시값이 있는 연료를 왜 다시 연구하는지 밝히는 데 집중했습니다. 심사 지적을 받은 뒤 시료 분석으로 검증한다는 점을 중심으로 본문을 고쳤습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>배출계수는 값만이 아니라 그 값이 얼마나 확실한지도 함께 보여야 한다고 보고 불확도를 같이 평가했습니다.</p></div></div>
@@ -217,13 +229,13 @@ section{margin-bottom:58px}h2{font-size:23px}
 <tr><th>탄소배출계수</th><td>73.2 tC/TJ</td></tr>
 <tr><th>CO₂ 배출계수</th><td>267.1 tCO₂/TJ</td></tr>
 <tr><th>탄소배출계수의 95% 불확도</th><td>±2.7%</td></tr></tbody></table></figure>
-<figure class="shot tall"><a href="images/poster-bfg.jpg" target="_blank" rel="noopener"><img src="images/poster-bfg.jpg" width="1300" height="1858" loading="lazy" alt="고로가스 탄소배출계수 학술대회 포스터" onerror="this.closest('figure').remove()"></a><p class="src">한국기후변화학회 2025 하반기 포스터. 월평균 자료로 먼저 계산한 단계여서 논문 값과 조금 다릅니다.</p></figure>
+<p class="src big"><a href="images/poster-bfg.jpg" target="_blank" rel="noopener">포스터 크게 보기</a> 한국기후변화학회 2025 하반기. 월평균 자료로 먼저 계산한 단계여서 논문 값과 조금 다릅니다.</p>
 </div></div></div></details>
 <details class="item study" id="case-electricity">
-<summary><span class="t"><small>학술대회 포스터, 최우수포스터논문상</small><h3>한국 전력 배출계수 재산정</h3><span class="d">국제 LCA 데이터베이스의 한국 전력 자료를 국내 통계로 바꿔 계산했습니다.</span></span><span class="n"><span><b>0.5594</b>kgCO₂eq/kWh, 소비단</span><span><b>-13.61<small>%</small></b>ecoinvent 원본과의 차이</span></span></summary>
+<summary><span class="thumb"><img src="images/poster-electricity.jpg" width="1400" height="954" alt="한국 전력 배출계수 재산정 포스터"></span><span class="t"><h3>한국전력통계를 반영한 ecoinvent 기반 전과정 한국 전력 배출계수 재산정</h3><span class="m">한국기후변화학회 2026 상반기 포스터, 최우수포스터논문상</span><span class="d">국제 LCA 데이터베이스의 한국 전력 자료를 국내 통계로 바꿔 계산했습니다.</span></span><span class="n"><span><b>0.5594</b>kgCO₂eq/kWh, 소비단</span><span><b>-13.61<small>%</small></b>ecoinvent 원본과의 차이</span></span></summary>
 <div class="body"><div class="cols"><div class="text"><p>LCA에서 널리 쓰는 데이터베이스 ecoinvent의 한국 전력 자료는 국내 통계와 발전 비중, 열효율, 송배전 손실률이 다릅니다. 세 가지를 한국전력통계 값으로 바꿔 다시 계산했습니다.</p><p>소비단 전력 1kWh의 배출계수는 0.5594 kgCO₂eq로, 원본보다 13.61% 낮고 한국환경산업기술원(KEITI) 값보다 약 5.5% 높습니다. 자료를 바꿔서 생긴 차이이며 감축률은 아닙니다.</p>
 <dl class="facts"><div><dt>시기</dt><dd>한국기후변화학회 포스터(2026 상반기), 한국환경보전원 통합 성과발표회 구두 발표(2026.09)</dd></div><div><dt>맡은 일</dt><dd>주제 선정부터 계산, 포스터 작성까지 전 과정(제1저자)</dd></div><div><dt>도구·자료</dt><dd>Brightway2, ecoinvent 3.10.1, 한국전력통계 제90호</dd></div><div><dt>기준</dt><dd>2020년 실적, IPCC 2021 GWP100</dd></div></dl>
-<div class="learn"><h4>중점을 둔 일</h4><p>ecoinvent 자료가 국내 통계와 어디서 다른지 찾는 데 집중했습니다. 기준연도를 2020년으로 맞춰 자료의 차이만 보이게 했습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>전력을 쓰는 LCA 결과는 모두 이 값의 영향을 받습니다. 널리 쓰는 데이터베이스라도 국내 조건과 맞는지 먼저 확인해야 한다고 봤습니다.</p></div><figure class="shot"><a href="images/poster-electricity.jpg" target="_blank" rel="noopener"><img src="images/poster-electricity.jpg" width="1400" height="954" loading="lazy" alt="한국 전력 배출계수 재산정 포스터의 윗부분" onerror="this.closest('figure').remove()"></a><p class="src">최우수포스터논문상을 받은 포스터의 윗부분입니다.</p></figure></div>
+<div class="learn"><h4>중점을 둔 일</h4><p>ecoinvent 자료가 국내 통계와 어디서 다른지 찾는 데 집중했습니다. 기준연도를 2020년으로 맞춰 자료의 차이만 보이게 했습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>전력을 쓰는 LCA 결과는 모두 이 값의 영향을 받습니다. 널리 쓰는 데이터베이스라도 국내 조건과 맞는지 먼저 확인해야 한다고 봤습니다.</p></div><p class="src big"><a href="images/poster-electricity.jpg" target="_blank" rel="noopener">포스터 윗부분 크게 보기</a> 최우수포스터논문상을 받은 포스터입니다.</p></div>
 <div class="figs">
 <figure aria-labelledby="f4"><figcaption id="f4">소비단 전력 배출계수 비교<span>kgCO₂eq/kWh</span></figcaption>
 <div class="dots"><span>KEITI</span><div class="track"><i style="--p:20.267%"></i></div><span class="v">0.5304</span>
@@ -243,7 +255,7 @@ section{margin-bottom:58px}h2{font-size:23px}
 <p class="src">계산 자료에서 다시 구한 값입니다. 학술대회 포스터에 실린 전원별 비율을 이 값으로 바로잡았습니다. 반올림 때문에 합이 100%와 조금 다릅니다.</p></figure>
 </div></div></div></details>
 <details class="item study" id="case-national">
-<summary><span class="t"><small>한국에너지공단 연구과제</small><h3>국가 온실가스 배출계수 개발</h3><span class="d">석탄, 기타에너지, Non-CO₂ 분야의 연구 실무 전반을 맡았습니다.</span></span><span class="n"><span><b>3<small>개 분야</small></b>석탄·기타에너지·Non-CO₂</span><span><b>19<small>개 호기</small></b>발전소 직접 측정, 2년 누적</span></span></summary>
+<summary><span class="thumb fit"><img src="images/lung-sampler.png" width="471" height="289" alt="배기가스 시료 채취 장치 구성도"></span><span class="t"><h3>에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발</h3><span class="m">한국에너지공단 연구과제, 2025-2026</span><span class="d">석탄, 기타에너지, Non-CO₂ 분야의 연구 실무 전반을 맡았습니다.</span></span><span class="n"><span><b>3<small>개 분야</small></b>석탄·기타에너지·Non-CO₂</span><span><b>19<small>개 호기</small></b>발전소 직접 측정, 2년 누적</span></span></summary>
 <div class="body"><div class="cols"><div class="text"><p>국가 온실가스 통계에 쓰는 에너지원별 발열량과 배출계수를 산정하는 과제입니다. 석탄, 기타에너지, Non-CO₂ 세 분야에서 자료 수집, 시료 채취와 분석, 배출계수 산정, 보고서 작성까지 실무 전반을 수행했습니다.</p>
 <dl class="facts"><div><dt>과제명</dt><dd>2025년·2026년 에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발</dd></div><div><dt>시기</dt><dd>2025-2026년</dd></div><div><dt>맡은 일</dt><dd>세 분야 연구 실무 전반. 연구계획, 예산, 보고서는 박사 연구원과 공동</dd></div><div><dt>도구·자료</dt><dd>GC, Excel</dd></div></dl>
 <div class="learn"><h4>중점을 둔 일</h4><p>자료를 확보하고 산정 근거를 갖추는 일에 가장 힘을 썼습니다. 먼저 협조한 발전소의 동의를 받아 다른 발전소를 설득했고, 최소표본수만 따지던 검증자료를 온실가스종합정보센터(GIR) 산정지침 기준으로 넓혔습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>산정방법은 이미 정해져 있어서 결과의 신뢰도는 현장 자료와 검증 근거에 달려 있다고 봤습니다.</p></div></div>
@@ -255,10 +267,23 @@ section{margin-bottom:58px}h2{font-size:23px}
 <tr><th>Non-CO₂</th><td>메탄, 아산화질소 배출계수</td></tr></tbody></table></figure>
 <figure aria-labelledby="f6"><figcaption id="f6">Non-CO₂를 직접 측정한 발전소 호기 수</figcaption>
 <div class="units"><b>2025년</b><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>10</b><b>2026년</b><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>9</b></div></figure>
-<figure class="shot" aria-label="배기가스 시료 채취 장치"><figcaption>Non-CO₂ 시료 채취 장치</figcaption><a href="images/lung-sampler.png" target="_blank" rel="noopener"><img src="images/lung-sampler.png" width="471" height="289" loading="lazy" alt="굴뚝의 배기가스가 채취관과 실리카겔을 지나 밀폐 용기 안의 시료채취백에 담기는 장치 구성도" onerror="this.closest('figure').remove()"></a><p class="src">렁샘플러(lung sampler)를 이용한 온실가스 채취. 과제 최종보고서</p></figure>
+<p class="src big"><a href="images/lung-sampler.png" target="_blank" rel="noopener">시료 채취 장치 크게 보기</a> 렁샘플러(lung sampler)를 이용한 온실가스 채취. 과제 최종보고서</p>
 <figure class="shot" aria-label="배출계수 산정 절차"><figcaption>Non-CO₂ 배출계수 산정 절차</figcaption><a href="images/ef-procedure.png" target="_blank" rel="noopener"><img src="images/ef-procedure.png" width="1746" height="603" loading="lazy" alt="연료 분석, 연소 배기가스량 산출, 메탄·아산화질소 배출량 산출, 배출계수 산정으로 이어지는 절차도" onerror="this.closest('figure').remove()"></a><p class="src">메탄·아산화질소 배출계수 산정 절차. 과제 최종보고서</p></figure>
 </div></div></div></details>
 </section>
+
+<section id="projects"><div class="bar-h"><h2>참여 과제</h2></div>
+<ul class="proj">
+<li><span>2026년 에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발</span><span>한국에너지공단</span><span>2026</span></li>
+<li><span>2025년 에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발</span><span>한국에너지공단</span><span>2025.06-2026.01</span></li>
+<li><span>영농부산물 소각에 의한 미세먼지 배출특성 구명 및 배출계수 개발</span><span>국립농업과학원</span><span>2025-2026</span></li>
+<li><span>기후·대기 측정치를 활용한 인벤토리 분석 고도화 방안 연구</span><span>온실가스종합정보센터</span><span>2026.05-2026.12</span></li>
+<li><span>전환 기후리스크 분석 및 재무적 영향 예측</span><span>한국환경산업기술원</span><span>2026-현재</span></li>
+<li><span>2026년 IPCC 대응 방안 연구</span><span>기상청</span><span>2026</span></li>
+<li><span>2025년 IPCC 대응 방안 연구</span><span>기상청</span><span>2025</span></li>
+<li><span>(반도체/디스플레이 산업계) 비이산화탄소 온실가스 배출계수 개발</span><span>한국환경산업기술원</span><span>2025-2026</span></li>
+<li><span>온실가스 감축 정책 및 기후테크 융합 연구와 전문인력 양성</span><span>한국환경보전원</span><span>2025</span></li>
+</ul></section>
 
 <section id="office"><div class="bar-h"><h2>행정실장 업무</h2></div>
 <p class="intro">연구사업 행정, 회계, 교육, 행사까지 법인 운영 실무 전반을 맡고 있습니다. 아래는 그중 비중이 큰 일입니다.</p>
@@ -292,21 +317,15 @@ section{margin-bottom:58px}h2{font-size:23px}
 </section>
 
 <section id="record"><div class="bar-h"><h2>논문·발표·수상</h2></div>
-<table class="list"><tbody>
-<tr><td>학술지 논문</td><td><a href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">고로가스의 탄소배출계수와 이산화탄소 배출계수 개발 및 불확도 평가</a></td><td>한국기후변화학회지 17(4), 2026.08, 제1저자</td></tr>
-<tr><td>학술지 논문</td><td><a href="https://doi.org/10.15531/KSCCR.2026.17.3.493" target="_blank" rel="noopener noreferrer">현장 분석 데이터 기반의 지속가능한 유연탄 수입국 평가 및 선정 연구: 다기준 의사결정(MCDM) 시나리오 분석을 중심으로</a></td><td>한국기후변화학회지 17(3), 2026.06, 제3저자</td></tr>
-<tr><td>학위논문</td><td>전과정평가에 의한 지열히트펌프의 온실가스 감축 특성 연구</td><td>세종대학교 석사, 심사 통과</td></tr>
-<tr><td>구두 발표</td><td>전과정평가에 의한 지열히트펌프의 온실가스 감축 특성 연구</td><td>세종대 공동학술대회, 2026.12</td></tr>
-<tr><td>구두 발표</td><td>ecoinvent 기반 한국 전력 배출계수 재산정</td><td>한국환경보전원 통합 성과발표회, 2026.09</td></tr>
-<tr><td>포스터</td><td>전과정평가에 의한 지열히트펌프의 온실가스 감축특성 연구</td><td>한국기후변화학회 2026 하반기</td></tr>
-<tr><td>포스터</td><td>한국전력통계를 반영한 ecoinvent 기반 전과정 한국 전력 배출계수 재산정</td><td>한국기후변화학회 2026 상반기</td></tr>
-<tr><td>포스터</td><td>과수 영농부산물 소각에 따른 온실가스 전구체 물질 배출계수 개발</td><td>한국기후변화학회 2026 상반기, 공동저자</td></tr>
-<tr><td>포스터</td><td>과수(배·사과·포도·복숭아) 농업잔재물 소각에 따른 SLCFs 배출계수 개발</td><td>한국환경보전원 통합 성과발표회, 2026.09, 공동저자</td></tr>
-<tr><td>포스터</td><td>고로가스의 탄소배출계수 개발 및 불확도 평가</td><td>한국기후변화학회 2025 하반기</td></tr>
-<tr><td>수상</td><td>최우수포스터논문상 (전력 배출계수 재산정 연구)</td><td>한국기후변화학회, 2026.12</td></tr>
-<tr><td>세션 운영</td><td>한국에너지공단 과제 기획세션</td><td>2회</td></tr>
-<tr><td>자격</td><td>온실가스배출권관리사 1급</td><td>2026.07</td></tr>
-</tbody></table></section>
+<dl class="cv rec">
+<div><dt>학술지 논문</dt><dd><p><span><a href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">고로가스의 탄소배출계수와 이산화탄소 배출계수 개발 및 불확도 평가</a></span><span>한국기후변화학회지 17(4), 2026.08, 제1저자</span></p><p><span><a href="https://doi.org/10.15531/KSCCR.2026.17.3.493" target="_blank" rel="noopener noreferrer">현장 분석 데이터 기반의 지속가능한 유연탄 수입국 평가 및 선정 연구: 다기준 의사결정(MCDM) 시나리오 분석을 중심으로</a></span><span>한국기후변화학회지 17(3), 2026.06, 제3저자</span></p></dd></div>
+<div><dt>학위논문</dt><dd><p><span>전과정평가에 의한 지열히트펌프의 온실가스 감축 특성 연구</span><span>세종대학교 석사, 심사 통과</span></p></dd></div>
+<div><dt>구두 발표</dt><dd><p><span>전과정평가에 의한 지열히트펌프의 온실가스 감축 특성 연구</span><span>세종대 공동학술대회, 2026.12</span></p><p><span>ecoinvent 기반 한국 전력 배출계수 재산정</span><span>한국환경보전원 통합 성과발표회, 2026.09</span></p></dd></div>
+<div><dt>포스터</dt><dd><p><span>전과정평가에 의한 지열히트펌프의 온실가스 감축특성 연구</span><span>한국기후변화학회 2026 하반기</span></p><p><span>한국전력통계를 반영한 ecoinvent 기반 전과정 한국 전력 배출계수 재산정</span><span>한국기후변화학회 2026 상반기</span></p><p><span>과수 소각에 따른 온실가스 전구체 물질 배출계수 개발 연구</span><span>한국기후변화학회 2026 상반기, 공동저자</span></p><p><span>과수(배·사과·포도·복숭아) 농업잔재물 소각에 따른 SLCFs 배출계수 개발</span><span>한국환경보전원 통합 성과발표회, 2026.09, 공동저자</span></p><p><span>고로가스의 탄소배출계수 개발 및 불확도 평가</span><span>한국기후변화학회 2025 하반기</span></p></dd></div>
+<div><dt>수상</dt><dd><p><span>최우수포스터논문상</span><span>한국기후변화학회, 2026.12, 한국전력통계를 반영한 ecoinvent 기반 전과정 한국 전력 배출계수 재산정</span></p></dd></div>
+<div><dt>세션 운영</dt><dd><p><span>한국에너지공단 과제 기획세션</span><span>2회</span></p></dd></div>
+<div><dt>자격</dt><dd><p><span>온실가스배출권관리사 1급</span><span>2026.07</span></p></dd></div>
+</dl></section>
 <footer>2026.12.28 수정</footer>
 </main>
 </div>
