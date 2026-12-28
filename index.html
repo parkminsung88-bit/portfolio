@@ -148,6 +148,7 @@ section{margin-bottom:58px}h2{font-size:23px}
 @media(max-width:380px){.units span{gap:3px}.units i{width:11px;height:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.side,.all,.item>summary::before,.item>summary::after{display:none}.page{display:block}figure,.item:not(.study){break-inside:avoid}body{font-size:10.5pt}}
+.intro{margin:16px 0 4px;color:var(--sub,#5b625d)}
 </style>
 </head>
 <body>
@@ -175,8 +176,8 @@ section{margin-bottom:58px}h2{font-size:23px}
 <details class="item study" id="case-lca">
 <summary><span class="t"><small>석사학위논문</small><h3>지열히트펌프와 가스보일러의 온실가스 배출량 비교</h3><span class="d">같은 난방을 할 때 지열히트펌프의 배출량이 얼마나 적은지 계산했습니다.</span></span><span class="n"><span><b>27.0<small>% 적음</small></b>운영단계</span><span><b>23.7<small>% 적음</small></b>공급과정 포함</span></span></summary>
 <div class="body"><div class="cols"><div class="text"><p>지열히트펌프는 전기를, 가스보일러는 LNG를 씁니다. 연료 사용량만으로는 비교할 수 없어서 난방공간 1m²에 1년 동안 제공하는 난방서비스를 기준으로 삼았습니다.</p><p>지열히트펌프의 배출량이 운영단계에서 27.0%, LNG와 전력의 공급과정까지 넣으면 23.7% 적었습니다. 중부지역 공공기관 업무용 건물의 난방을 기준으로 한 결과입니다.</p>
-<dl class="facts"><div><dt>시기</dt><dd>2026년 심사 통과</dd></div><div><dt>맡은 일</dt><dd>연구 설계, 자료 수집, 계산, 논문 작성</dd></div><div><dt>도구·자료</dt><dd>Brightway2(Python), 한국환경산업기술원 전력·LNG 데이터</dd></div><div><dt>발표</dt><dd>한국기후변화학회 포스터(2026 하반기), 세종대 공동학술대회 구두 발표(2026.12)</dd></div></dl>
-<div class="learn"><h4>배운 점</h4><p>감축률은 계산에 넣은 범위에 따라 달라집니다. 결과를 말할 때는 범위도 함께 밝혀야 한다는 것을 배웠습니다.</p></div><figure class="shot tall"><a href="images/poster-heatpump.jpg" target="_blank" rel="noopener"><img src="images/poster-heatpump.jpg" width="1400" height="1979" loading="lazy" alt="지열히트펌프 전과정평가 학술대회 포스터" onerror="this.closest('figure').remove()"></a><p class="src">한국기후변화학회 2026 하반기 포스터</p></figure></div>
+<dl class="facts"><div><dt>시기</dt><dd>2026년 심사 통과</dd></div><div><dt>맡은 일</dt><dd>연구 설계부터 계산, 논문 작성까지 전 과정</dd></div><div><dt>도구·자료</dt><dd>Brightway2(Python), 한국환경산업기술원 전력·LNG 데이터</dd></div><div><dt>발표</dt><dd>한국기후변화학회 포스터(2026 하반기), 세종대 공동학술대회 구두 발표(2026.12)</dd></div></dl>
+<div class="learn"><h4>중점을 둔 일</h4><p>두 설비를 같은 기준에서 비교할 조건을 정하는 데 가장 공을 들였습니다. 기능단위와 시스템경계를 먼저 정하고 외부 전문가에게 두 차례 검토받았습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>감축률은 계산에 넣은 범위에 따라 달라집니다. 그래서 운영단계 결과와 공급과정을 포함한 결과를 함께 제시했습니다.</p></div><figure class="shot tall"><a href="images/poster-heatpump.jpg" target="_blank" rel="noopener"><img src="images/poster-heatpump.jpg" width="1400" height="1979" loading="lazy" alt="지열히트펌프 전과정평가 학술대회 포스터" onerror="this.closest('figure').remove()"></a><p class="src">한국기후변화학회 2026 하반기 포스터</p></figure></div>
 <div class="figs">
 <figure aria-labelledby="f1"><figcaption id="f1">난방 1m²당 연간 온실가스 배출량<span>kgCO₂eq/(m²·yr)</span></figcaption>
 <div class="key"><span><i></i>가스보일러</span><span><i class="on"></i>지열히트펌프</span></div>
@@ -202,8 +203,8 @@ section{margin-bottom:58px}h2{font-size:23px}
 <details class="item study" id="case-bfg">
 <summary><span class="t"><small>학술지 논문</small><h3>고로가스 배출계수와 불확도</h3><span class="d">실측자료로 배출계수를 다시 계산하고 그 값이 얼마나 확실한지 평가했습니다.</span></span><span class="n"><span><b>73.2</b>tC/TJ, 탄소배출계수</span><span><b>±2.7<small>%</small></b>95% 불확도</span></span></summary>
 <div class="body"><div class="cols"><div class="text"><p>고로가스는 이미 고시된 배출계수가 있지만 학술 연구는 드물었습니다. 연구실에 쌓인 실측자료로 탄소배출계수와 CO₂ 배출계수를 다시 계산하고, 그 값이 얼마나 확실한지 함께 제시했습니다.</p><p>국가 고유계수보다 약 0.4% 낮고 IPCC 2006 기본값보다 약 3.4% 높습니다.</p>
-<dl class="facts"><div><dt>시기</dt><dd>2026년 8월 게재</dd></div><div><dt>맡은 일</dt><dd>주제 발굴, 자료 분석, 논문 작성, 심사 대응</dd></div><div><dt>도구·자료</dt><dd>일평균 295일분, 몬테카를로 시뮬레이션 10,000회</dd></div><div><dt>원문</dt><dd><a href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">한국기후변화학회지 17(4), 745-751</a></dd></div></dl>
-<div class="learn"><h4>배운 점</h4><p>이미 고시된 값을 다시 연구하려면 그 필요성부터 설명해야 한다는 것을 심사를 거치며 배웠습니다.</p></div></div>
+<dl class="facts"><div><dt>시기</dt><dd>2026년 8월 게재</dd></div><div><dt>맡은 일</dt><dd>주제 발굴부터 분석, 논문 작성, 심사 대응까지 전 과정</dd></div><div><dt>도구·자료</dt><dd>일평균 295일분, 몬테카를로 시뮬레이션 10,000회</dd></div><div><dt>원문</dt><dd><a href="https://jccr.re.kr/_PR/view/?aidx=50709&amp;bidx=4541" target="_blank" rel="noopener noreferrer">한국기후변화학회지 17(4), 745-751</a></dd></div></dl>
+<div class="learn"><h4>중점을 둔 일</h4><p>이미 고시값이 있는 연료를 왜 다시 연구하는지 밝히는 데 집중했습니다. 심사 지적을 받은 뒤 시료 분석으로 검증한다는 점을 중심으로 본문을 고쳤습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>배출계수는 값만이 아니라 그 값이 얼마나 확실한지도 함께 보여야 한다고 보고 불확도를 같이 평가했습니다.</p></div></div>
 <div class="figs">
 <figure aria-labelledby="f3"><figcaption id="f3">고로가스 탄소배출계수 비교<span>tC/TJ</span></figcaption>
 <div class="dots"><span>IPCC 2006</span><div class="track"><i style="--p:38.667%"></i></div><span class="v">70.8</span>
@@ -221,8 +222,8 @@ section{margin-bottom:58px}h2{font-size:23px}
 <details class="item study" id="case-electricity">
 <summary><span class="t"><small>학술대회 포스터, 최우수포스터논문상</small><h3>한국 전력 배출계수 재산정</h3><span class="d">국제 LCA 데이터베이스의 한국 전력 자료를 국내 통계로 바꿔 계산했습니다.</span></span><span class="n"><span><b>0.5594</b>kgCO₂eq/kWh, 소비단</span><span><b>-13.61<small>%</small></b>ecoinvent 원본과의 차이</span></span></summary>
 <div class="body"><div class="cols"><div class="text"><p>LCA에서 널리 쓰는 데이터베이스 ecoinvent의 한국 전력 자료는 국내 통계와 발전 비중, 열효율, 송배전 손실률이 다릅니다. 세 가지를 한국전력통계 값으로 바꿔 다시 계산했습니다.</p><p>소비단 전력 1kWh의 배출계수는 0.5594 kgCO₂eq로, 원본보다 13.61% 낮고 한국환경산업기술원(KEITI) 값보다 약 5.5% 높습니다. 자료를 바꿔서 생긴 차이이며 감축률은 아닙니다.</p>
-<dl class="facts"><div><dt>시기</dt><dd>한국기후변화학회 포스터(2026 상반기), 한국환경보전원 통합 성과발표회 구두 발표(2026.09)</dd></div><div><dt>맡은 일</dt><dd>주제 선정, 자료 수집, 계산, 포스터 작성(제1저자)</dd></div><div><dt>도구·자료</dt><dd>Brightway2, ecoinvent 3.10.1, 한국전력통계 제90호</dd></div><div><dt>기준</dt><dd>2020년 실적, IPCC 2021 GWP100</dd></div></dl>
-<div class="learn"><h4>배운 점</h4><p>널리 쓰는 데이터베이스라도 국내 조건과 맞는지 먼저 확인해야 한다는 것을 배웠습니다.</p></div><figure class="shot"><a href="images/poster-electricity.jpg" target="_blank" rel="noopener"><img src="images/poster-electricity.jpg" width="1400" height="954" loading="lazy" alt="한국 전력 배출계수 재산정 포스터의 윗부분" onerror="this.closest('figure').remove()"></a><p class="src">최우수포스터논문상을 받은 포스터의 윗부분입니다.</p></figure></div>
+<dl class="facts"><div><dt>시기</dt><dd>한국기후변화학회 포스터(2026 상반기), 한국환경보전원 통합 성과발표회 구두 발표(2026.09)</dd></div><div><dt>맡은 일</dt><dd>주제 선정부터 계산, 포스터 작성까지 전 과정(제1저자)</dd></div><div><dt>도구·자료</dt><dd>Brightway2, ecoinvent 3.10.1, 한국전력통계 제90호</dd></div><div><dt>기준</dt><dd>2020년 실적, IPCC 2021 GWP100</dd></div></dl>
+<div class="learn"><h4>중점을 둔 일</h4><p>ecoinvent 자료가 국내 통계와 어디서 다른지 찾는 데 집중했습니다. 기준연도를 2020년으로 맞춰 자료의 차이만 보이게 했습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>전력을 쓰는 LCA 결과는 모두 이 값의 영향을 받습니다. 널리 쓰는 데이터베이스라도 국내 조건과 맞는지 먼저 확인해야 한다고 봤습니다.</p></div><figure class="shot"><a href="images/poster-electricity.jpg" target="_blank" rel="noopener"><img src="images/poster-electricity.jpg" width="1400" height="954" loading="lazy" alt="한국 전력 배출계수 재산정 포스터의 윗부분" onerror="this.closest('figure').remove()"></a><p class="src">최우수포스터논문상을 받은 포스터의 윗부분입니다.</p></figure></div>
 <div class="figs">
 <figure aria-labelledby="f4"><figcaption id="f4">소비단 전력 배출계수 비교<span>kgCO₂eq/kWh</span></figcaption>
 <div class="dots"><span>KEITI</span><div class="track"><i style="--p:20.267%"></i></div><span class="v">0.5304</span>
@@ -242,16 +243,16 @@ section{margin-bottom:58px}h2{font-size:23px}
 <p class="src">계산 자료에서 다시 구한 값입니다. 학술대회 포스터에 실린 전원별 비율을 이 값으로 바로잡았습니다. 반올림 때문에 합이 100%와 조금 다릅니다.</p></figure>
 </div></div></div></details>
 <details class="item study" id="case-national">
-<summary><span class="t"><small>한국에너지공단 연구과제</small><h3>국가 온실가스 배출계수 개발</h3><span class="d">석탄, 기타에너지, Non-CO₂ 분야의 발열량과 배출계수 산정을 맡았습니다.</span></span><span class="n"><span><b>3<small>개 분야</small></b>석탄·기타에너지·Non-CO₂</span><span><b>19<small>개 호기</small></b>발전소 직접 측정, 2년 누적</span></span></summary>
-<div class="body"><div class="cols"><div class="text"><p>국가 온실가스 통계에 쓰는 에너지원별 발열량과 배출계수를 산정하는 과제입니다. 소속 연구팀은 석탄, 기타에너지, Non-CO₂ 분야를 맡았습니다.</p><p>석탄은 시료의 발열량·원소·공업분석을 직접 했습니다. Non-CO₂는 가스복합발전소 누적 19개 호기를 찾아가 시료를 채취하고 분석했습니다.</p>
-<dl class="facts"><div><dt>과제명</dt><dd>2025년·2026년 에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발</dd></div><div><dt>시기</dt><dd>2025-2026년</dd></div><div><dt>도구·자료</dt><dd>GC, Excel</dd></div></dl>
-<div class="learn"><h4>배운 점</h4><p>배출계수를 만드는 일은 계산보다 현장 자료를 얻는 데서 먼저 막힌다는 것을 배웠습니다. 이미 협조한 발전소의 사례가 다른 곳을 설득하는 근거가 됐습니다.</p></div></div>
+<summary><span class="t"><small>한국에너지공단 연구과제</small><h3>국가 온실가스 배출계수 개발</h3><span class="d">석탄, 기타에너지, Non-CO₂ 분야의 연구 실무 전반을 맡았습니다.</span></span><span class="n"><span><b>3<small>개 분야</small></b>석탄·기타에너지·Non-CO₂</span><span><b>19<small>개 호기</small></b>발전소 직접 측정, 2년 누적</span></span></summary>
+<div class="body"><div class="cols"><div class="text"><p>국가 온실가스 통계에 쓰는 에너지원별 발열량과 배출계수를 산정하는 과제입니다. 석탄, 기타에너지, Non-CO₂ 세 분야에서 자료 수집, 시료 채취와 분석, 배출계수 산정, 보고서 작성까지 실무 전반을 수행했습니다.</p>
+<dl class="facts"><div><dt>과제명</dt><dd>2025년·2026년 에너지원별 열량환산기준 및 국가 온실가스 배출계수 개발</dd></div><div><dt>시기</dt><dd>2025-2026년</dd></div><div><dt>맡은 일</dt><dd>세 분야 연구 실무 전반. 연구계획, 예산, 보고서는 박사 연구원과 공동</dd></div><div><dt>도구·자료</dt><dd>GC, Excel</dd></div></dl>
+<div class="learn"><h4>중점을 둔 일</h4><p>자료를 확보하고 산정 근거를 갖추는 일에 가장 힘을 썼습니다. 먼저 협조한 발전소의 동의를 받아 다른 발전소를 설득했고, 최소표본수만 따지던 검증자료를 온실가스종합정보센터(GIR) 산정지침 기준으로 넓혔습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>산정방법은 이미 정해져 있어서 결과의 신뢰도는 현장 자료와 검증 근거에 달려 있다고 봤습니다.</p></div></div>
 <div class="figs">
-<figure aria-labelledby="f7"><figcaption id="f7">분야별로 한 일</figcaption>
-<table><thead><tr><th>분야</th><th>한 일</th></tr></thead><tbody>
-<tr><th>석탄</th><td>자료 수집, 시료 분석, 발열량·탄소배출계수 산정</td></tr>
-<tr><th>기타에너지 (천연가스·도시가스·전기)</th><td>발열량·탄소배출계수 산정</td></tr>
-<tr><th>Non-CO₂ (메탄·아산화질소)</th><td>발전소 섭외, 시료 채취, GC 분석, 배출계수 계산</td></tr></tbody></table></figure>
+<figure aria-labelledby="f7"><figcaption id="f7">맡은 분야</figcaption>
+<table><thead><tr><th>분야</th><th>산정한 값</th></tr></thead><tbody>
+<tr><th>석탄</th><td>발열량, 탄소배출계수</td></tr>
+<tr><th>기타에너지 (천연가스·도시가스·전기)</th><td>발열량, 탄소배출계수</td></tr>
+<tr><th>Non-CO₂</th><td>메탄, 아산화질소 배출계수</td></tr></tbody></table></figure>
 <figure aria-labelledby="f6"><figcaption id="f6">Non-CO₂를 직접 측정한 발전소 호기 수</figcaption>
 <div class="units"><b>2025년</b><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>10</b><b>2026년</b><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>9</b></div></figure>
 <figure class="shot" aria-label="배기가스 시료 채취 장치"><figcaption>Non-CO₂ 시료 채취 장치</figcaption><a href="images/lung-sampler.png" target="_blank" rel="noopener"><img src="images/lung-sampler.png" width="471" height="289" loading="lazy" alt="굴뚝의 배기가스가 채취관과 실리카겔을 지나 밀폐 용기 안의 시료채취백에 담기는 장치 구성도" onerror="this.closest('figure').remove()"></a><p class="src">렁샘플러(lung sampler)를 이용한 온실가스 채취. 과제 최종보고서</p></figure>
@@ -260,6 +261,7 @@ section{margin-bottom:58px}h2{font-size:23px}
 </section>
 
 <section id="office"><div class="bar-h"><h2>행정실장 업무</h2></div>
+<p class="intro">연구사업 행정, 회계, 교육, 행사까지 법인 운영 실무 전반을 맡고 있습니다. 아래는 그중 비중이 큰 일입니다.</p>
 <details class="item" id="case-contract">
 <summary><h3>연구과제 계약과 예산</h3><span class="d">입찰부터 정산까지 연구사업 행정을 맡고 있습니다.</span></summary>
 <div class="body sub"><p>입찰 서류, 착수계, 선금 청구, 사업비 산출내역, IRIS 등록, 연구비 정산을 처리합니다. IPCC 대응 방안 연구와 전환 기후리스크 과제의 계약·예산 행정도 맡았습니다.</p><p>연차별 계약 자료와 예산 자료가 맞지 않던 과제는 2차년도 예산을 다시 짜서 추가 변경 없이 집행했습니다.</p></div></details>
@@ -276,8 +278,8 @@ section{margin-bottom:58px}h2{font-size:23px}
 
 <section id="more"><div class="bar-h"><h2>그 밖의 활동</h2></div>
 <details class="item" id="case-agriculture">
-<summary><h3>영농부산물 소각 배출특성 연구</h3><span class="d">국립농업과학원 과제에서 시료 준비, 장비 운용, 배출계수 계산을 맡았습니다.</span></summary>
-<div class="body sub"><p>2025년부터 참여했고 2026년에는 과수 부산물 분석을 맡았습니다. 과수 연구는 공동저자로 포스터 2회 발표에 참여했습니다.</p><figure class="shot"><a href="images/residue-system.jpg" target="_blank" rel="noopener"><img src="images/residue-system.jpg" width="526" height="265" loading="lazy" alt="배관으로 이어진 연소동과 측정동 컨테이너의 외관" onerror="this.closest('figure').remove()"></a><p class="src">영농부산물 소각 실험 시스템. 왼쪽이 연소동, 오른쪽이 측정동입니다.</p></figure></div></details>
+<summary><h3>영농부산물 소각 배출특성 연구</h3><span class="d">국립농업과학원 과제에서 소각 실험부터 배출계수 산정까지 실무를 맡았습니다.</span></summary>
+<div class="body sub"><p>2025년부터 참여했고 2026년에는 과수 부산물 분석에 중점을 뒀습니다. 과수 연구는 공동저자로 포스터 2회 발표에 참여했습니다.</p><figure class="shot"><a href="images/residue-system.jpg" target="_blank" rel="noopener"><img src="images/residue-system.jpg" width="526" height="265" loading="lazy" alt="배관으로 이어진 연소동과 측정동 컨테이너의 외관" onerror="this.closest('figure').remove()"></a><p class="src">영농부산물 소각 실험 시스템. 왼쪽이 연소동, 오른쪽이 측정동입니다.</p></figure></div></details>
 <details class="item" id="case-teaching">
 <summary><h3>초·중학생 기후·환경 직업 교육</h3><span class="d">광진구 프로그램에서 두 차례 강의했습니다. 회당 약 40~50명이 들었습니다.</span></summary>
 <div class="body sub"><p>광진구 「미래를 바꾸는 Green Job 탐험」 강사로 2025년 8월에 재생에너지와 환경기술 분야의 직업을 소개했습니다.</p></div></details>
