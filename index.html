@@ -44,6 +44,7 @@ main{padding:52px 0 0}
 h1{font-size:60px;font-weight:800;letter-spacing:-.04em;line-height:1.1}
 h1 span{font-size:20px;font-weight:400;letter-spacing:0;color:var(--sub);margin-left:14px}
 .lead{font-size:20px;line-height:1.65;letter-spacing:-.01em;margin:18px 0 32px;max-width:36em}
+.mail{margin:-14px 0 32px}.mail a,footer a{display:inline-block;padding:4px 0}
 .cv{border-top:1px solid var(--rule)}
 .cv>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--rule)}
 .cv dt{font-weight:600}
@@ -123,7 +124,7 @@ figcaption span{font-weight:400;color:var(--sub);font-size:13px;margin-left:6px}
 
 .shot img{display:block;width:100%;height:auto;border:1px solid var(--rule)}.shot .src{margin-top:8px}.figs .shot img{padding:14px}.m b{font-weight:600;color:var(--ink)}
 .sub .shot{margin-top:18px}.sub .small{max-width:180px}
-.learn{margin-top:22px}.figs .learn{margin-top:26px}.figs figure+.learn{margin-top:34px;padding-top:22px;border-top:1px solid var(--rule)}.learn h4{margin-bottom:4px}.learn h4,.focus h3{font-size:16px;font-weight:700;color:var(--green)}
+.learn{margin-top:22px}.figs .learn{margin-top:26px}.figs figure+.learn{margin-top:34px;padding-top:22px;border-top:1px solid var(--rule)}.learn h4{margin-bottom:4px}.learn p+p{margin-top:10px}.learn h4,.focus h3{font-size:16px;font-weight:700;color:var(--green)}
 .share{display:grid;grid-template-columns:100px 1fr;gap:7px 14px;font-size:14px;align-items:center}
 .share div{display:flex;align-items:center;gap:9px;font-variant-numeric:tabular-nums}.share div::before{content:"";height:14px;width:calc((100% - 56px)*var(--v)/65.7);background:var(--gray)}.share .on::before{background:var(--green)}
 
@@ -157,7 +158,7 @@ footer{font-size:14px;color:var(--sub);padding-bottom:36px}
 main{padding-top:36px}
 }
 @media(max-width:760px){
-h1{font-size:46px}h1 span{font-size:18px;margin-left:10px}.lead{font-size:18px;margin:16px 0 30px}
+h1{font-size:46px}h1 span{font-size:18px;margin-left:10px}.lead{font-size:18px;margin:16px 0 30px}.mail{margin:-18px 0 26px}
 .cv>div{grid-template-columns:1fr;gap:4px}.cv dt{color:var(--sub);font-weight:400;font-size:14px}.cv p{grid-template-columns:1fr;gap:0}.cv p>span:last-child:not(:first-child){text-align:left;font-size:14px}
 section{margin-bottom:72px}h2{font-size:26px}
 .item>summary,.study>summary,.cols{grid-template-columns:minmax(0,1fr);row-gap:4px}
@@ -190,8 +191,9 @@ section{margin-bottom:72px}h2{font-size:26px}
 <main id="main" tabindex="-1">
 <section id="about"><h1>박민성<span>Minsung Park</span></h1>
 <p class="lead">온실가스 배출계수와 <span class="nb">전과정평가(LCA)를</span> 연구합니다. 발전소에서 시료를 채취하는 일부터 분석, 계산, 불확도 평가, 논문 작성까지 <span class="nb">해 왔습니다.</span> 한국기후환경원 행정실장으로 연구과제 계약과 예산, 회계, 법인 운영도 맡고 있습니다.</p>
+<p class="mail"><a href="mailto:parkminsung88@gmail.com">parkminsung88@gmail.com</a></p>
 <dl class="cv top">
-<div><dt>학력</dt><dd><p><span>세종대학교 대학원 기후에너지융합학과 <span class="nb">석사과정, 졸업 예정</span></span><span>2025.03-현재</span></p><p><span>세종대학교 환경에너지공간융합학과 학사</span><span>2019.03-2025.02</span></p></dd></div>
+<div><dt>학력</dt><dd><p><span>세종대학교 대학원 기후에너지융합학과 <span class="nb">석사과정, 2027.02 졸업 예정</span></span><span>2025.03-현재</span></p><p><span>세종대학교 환경에너지공간융합학과 학사</span><span>2019.03-2025.02</span></p></dd></div>
 <div><dt>경력</dt><dd><p><span>한국기후환경원 행정실장</span><span>2025.06-현재</span></p><p><span>논문연구방법론(대학원), 지구환경과 <span class="nb">기후변화(학부) 조교</span></span><span>2025-2026</span></p></dd></div>
 <div><dt>수상·자격</dt><dd><p><span>한국기후변화학회 최우수포스터논문상</span><span>2026.12</span></p><p><span>온실가스배출권관리사 1급</span><span>2026.07</span></p></dd></div>
 <div><dt>도구</dt><dd><p><span>Brightway2(Python), ecoinvent, <span class="nb">SimaPro(사용 경험)</span>, 몬테카를로 시뮬레이션, GC, Excel, <span class="nb">Claude Code</span>, MCP, IRIS, 나라장터</span></p></dd></div>
@@ -233,7 +235,7 @@ section{margin-bottom:72px}h2{font-size:26px}
 <span class="on">본 연구</span><div class="track"><u style="--a:41.867%;--b:68.667%"></u><i class="on" style="--p:54.667%"></i></div><span class="v on">73.2</span>
 <div class="axis"><span>65</span><span>70</span><span>75</span><span>80</span></div></div>
 <p class="src">연한 띠는 본 연구의 95% 구간(71.28-75.30)입니다. 국가 고유계수는 단위를 환산한 값입니다.</p></figure>
-<div class="learn"><h4>중점을 둔 일</h4><p>이미 고시값이 있는 연료를 왜 다시 연구하는지 밝히는 데 집중했습니다. 심사 지적을 받은 뒤 시료 분석으로 검증한다는 점을 중심으로 본문을 고쳤습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>배출계수는 값만이 아니라 그 값이 얼마나 확실한지도 함께 보여야 한다고 보고 불확도를 같이 평가했습니다.</p></div>
+<div class="learn"><h4>중점을 둔 일</h4><p>이미 고시값이 있는 연료를 왜 다시 연구하는지 밝히는 데 집중했습니다. 세 차례 심사에서 가장 어려웠던 지적은 사업장이 해마다 의무로 산정하는 값을 정리한 것뿐이며, 그 값이 들어간 국가 고유계수와 비슷한 것은 당연하다는 의견이었습니다.</p><p>지적을 받아들여 국가 고유계수와 가깝다는 점을 근거로 내세우지 않았습니다. 대신 공개되지 않던 사업장 단위의 산정 과정과 불확도를 보여 주는 연구로 방향을 바꾸고, 이상치를 뺀 295일 자료로 불확도를 다시 계산했습니다.</p></div><div class="learn"><h4>생각한 점</h4><p>배출계수는 값만이 아니라 그 값이 얼마나 확실한지도 함께 보여야 한다고 보고 불확도를 같이 평가했습니다.</p></div>
 </div></div></div></details>
 <details class="item study" id="case-electricity">
 <summary><span class="thumb"><img src="images/fig-electricity.png" width="800" height="600" alt="IEA 통계와 한국전력통계의 2020년 발전 비중 비교"></span><span class="t"><h3>한국전력통계를 반영한 ecoinvent 기반 전과정 한국 전력 배출계수 재산정</h3><span class="m">한국기후변화학회 2026 상반기 포스터, <b>최우수포스터논문상</b></span><span class="d">국제 LCA 데이터베이스의 한국 전력 자료를 국내 통계로 바꿔 계산했습니다.</span></span><span class="n"><span><b>0.5594</b>kgCO₂eq/kWh, 소비단</span><span><b>-13.61<small>%</small></b>ecoinvent 원본과의 차이</span></span></summary>
@@ -281,21 +283,21 @@ section{margin-bottom:72px}h2{font-size:26px}
 <div class="duty">
 <div id="case-contract"><h3>연구사업 계약과 예산</h3><p>나라장터 입찰, 과업수행계획서와 착수계, 선금 청구, 사업비 산출내역, <span class="nb">IRIS 등록과</span> 참여연구원 관리, 연구비 정산. IPCC 대응 방안 연구와 전환 기후리스크 과제의 <span class="nb">계약과 예산 행정</span></p></div>
 <div id="case-corp"><h3>회계와 세무</h3><p>급여, 학생인건비, 전문가 활용비, 강사비 지급. 법인카드와 회계자료 관리, 소득세, 부가가치세, 법인세 행정, 세무사·회계사와 결산 자료 검토</p></div>
-<div id="case-meeting"><h3>법인 운영</h3><p>정기총회, 이사회, 월례회의 운영과 자료 작성, 발표, 회의록. 공문, 기관 홍보자료, 홈페이지 관리</p></div>
-<div id="case-platform"><h3>교육사업</h3><p>온실가스배출권관리사 교육의 일정, 모집, 강사와 강의자료, 온라인 강의, 현장 운영. <span class="nb">2026년 1회</span> 시험에 41명 응시</p></div>
-<div id="case-event"><h3>포럼과 행사</h3><p>참석자 초청과 명단, 명찰·명패, 현수막, 프로그램북 제작과 현장 운영</p></div>
-<div id="case-external"><h3>대외협력</h3><p>인도네시아 하수슬러지 고형연료화 사업과 메탄 측정 용역의 계약 행정, COP33 유치 전문가 서명 접수와 명단 정리</p></div>
+<div id="case-meeting"><h3>법인 운영</h3><p>정기총회, 이사회, 월례회의 운영과 자료 작성, 발표, 회의록. 공문, 기관 홍보자료, 외부 업체와 협의한 홈페이지 제작과 관리</p></div>
+<div id="case-platform"><h3>교육사업</h3><p>온실가스배출권관리사 교육의 일정, 모집, 강사와 강의자료, 온라인 강의, 현장 운영. <span class="nb">2026년 1회</span> 시험에 41명 응시. 광진구 기후시민교육의 정산과 현장 운영 일부</p></div>
+<div id="case-event"><h3>포럼과 행사</h3><p>참석자 초청과 명단, 명찰·명패, 현수막, 프로그램북 제작과 현장 운영. 공동학술대회는 준비부터 운영까지 대부분 맡았고, <span class="nb">탄소포럼은</span> 서류와 현장을 지원</p></div>
+<div id="case-external"><h3>대외협력</h3><p>인도네시아 하수슬러지 고형연료화 사업과 메탄 측정 용역의 계약 행정, COP33 유치 전문가 서명 접수와 명단 정리, 기관 협약의 협의와 협약서 준비</p></div>
 </div>
 <div class="focus">
 <h3>중점을 둔 일</h3>
 <div><p><b>예산 재편성</b>연차별 계약 자료와 예산 자료가 맞지 않던 과제는 꼭 써야 할 금액부터 산정하고 원장과 협의해 2차년도 예산을 다시 짰고, 추가 변경 없이 집행했습니다.</p>
-<p><b>교육 플랫폼</b>교육생별 진도율을 확인하는 온라인 플랫폼을 외부 개발자와 구축했습니다. 오래 관리할 수 있도록 개발은 전문가에게 맡기고 필요한 기능을 정하는 데 집중했습니다. 교육생 의견을 듣고 마지막 요약 강의도 제안해 도입했습니다.</p></div>
+<p><b>교육 플랫폼</b>처음에는 온라인 강의 시스템을 직접 만들어 봤지만 혼자 계속 유지관리하기 어렵다고 판단했습니다. 그래서 개발은 외부에 맡기고, 교육생별 진도율 확인처럼 필요한 기능을 정하는 데 집중했습니다. 교육생 의견을 듣고 마지막 요약 강의도 제안해 도입했습니다.</p></div>
 <h3>생각한 점</h3>
 <div><p>계약, 예산, 정산 자료가 서로 맞아야 연구도 행사도 제때 진행된다고 봤습니다. 그래서 자료가 어긋난 곳부터 찾아 맞췄습니다.</p></div>
 </div>
 <div class="forum" id="case-forum">
 <a href="images/forum-booklet.jpg" target="_blank" rel="noopener"><img src="images/forum-booklet.jpg" width="800" height="1130" loading="lazy" alt="창립포럼 자료집 표지"></a>
-<div><h3>기후에너지리더스포럼</h3><p>창립포럼과 송년포럼에 각각 약 100~150명이 참석했습니다. 프로그램북, 명찰, 현수막을 준비하고 당일 현장을 운영했습니다. 명찰은 빈 양식을 10%가량 더 만들어 두어 당일 추가된 참석자에게 대응했습니다.</p>
+<div><h3>기후에너지리더스포럼</h3><p>창립포럼과 송년포럼에 각각 약 100~150명이 참석했습니다. 프로그램북, 명찰, 현수막을 준비하고 당일 현장을 운영했습니다. 송년포럼은 온라인 신청 폼과 구글시트로 참석자를 관리했습니다. 명찰은 빈 양식을 10%가량 더 만들어 두어 당일 추가된 참석자에게 대응했습니다.</p>
 <a href="images/forum-banner.jpg" target="_blank" rel="noopener"><img src="images/forum-banner.jpg" width="1600" height="240" loading="lazy" alt="송년포럼 현수막 시안"></a>
 <p class="src">창립포럼 자료집 표지와 송년포럼 현수막 시안입니다. 표지와 배경은 생성형 AI로 제작했습니다.</p></div>
 </div>
@@ -339,7 +341,7 @@ section{margin-bottom:72px}h2{font-size:26px}
 <div><dt>세션 운영</dt><dd><p><span>한국에너지공단 과제 기획세션</span><span>2회</span></p></dd></div>
 <div><dt>자격</dt><dd><p><span>온실가스배출권관리사 1급</span><span>2026.07</span></p></dd></div>
 </dl></section>
-<footer>2026.12.28 수정</footer>
+<footer>박민성, <a href="mailto:parkminsung88@gmail.com">parkminsung88@gmail.com</a><br>2026.12.28 수정</footer>
 </main>
 </div>
 <script>
